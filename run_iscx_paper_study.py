@@ -79,6 +79,10 @@ def train(tag, batch, seed, epochs, credit, provenance, position_selection=None,
     configuration['runner_sha256'] = hashlib.sha256((ROOT / 'run_author_gpu.py').read_bytes()).hexdigest()
     if track_policy_change:
         configuration['policy_change_recorded'] = True
+    if credit == 'paired-shrinkage':
+        configuration['rollouts_per_session'] = 2
+        configuration['paired_baseline_sha256'] = hashlib.sha256(
+            (ROOT / 'iscx_paired_baseline.py').read_bytes()).hexdigest()
     if position_selection is not None:
         configuration['position_selection_sha256'] = hashlib.sha256(position_selection.read_bytes()).hexdigest()
         configuration['position_rule_code_sha256'] = hashlib.sha256(
@@ -235,7 +239,8 @@ def report_training_curves(tag, runs, epochs):
         print(f'Training record: {output}', flush=True)
 
 
-def check_credit_assignment(tag, baseline, seed, epochs, provenance, train_only):
+def check_credit_assignment(tag, baseline, seed, epochs, provenance, train_only,
+                            credit='per-trace', stage='credit-check'):
     baseline = baseline.resolve()
     reference = json.loads((baseline / 'condition_audit.json').read_text(encoding='utf-8'))
     required = {
@@ -251,24 +256,24 @@ def check_credit_assignment(tag, baseline, seed, epochs, provenance, train_only)
     if not train_only and not (baseline / 'training' / f'epoch-{epochs:04d}.pth').is_file():
         raise FileNotFoundError(f'Reference needs a saved checkpoint at epoch {epochs}. '
                                 'Use a saved epoch or --train-only to compare loss curves alone.')
-    print(f'Reusing released baseline from {baseline}; training just the per-trace strategy.', flush=True)
-    candidate = train(tag, 256, seed, epochs, 'per-trace', provenance, track_policy_change=True)
-    runs = [(256, 'released', baseline), (256, 'per-trace', candidate)]
+    print(f'Reusing released baseline from {baseline}. Training {credit}.', flush=True)
+    candidate = train(tag, 256, seed, epochs, credit, provenance, track_policy_change=True)
+    runs = [(256, 'released', baseline), (256, credit, candidate)]
     report_training_curves(tag, runs, epochs)
     if not train_only:
-        summarize(tag + '-credit-check', runs, epochs)
+        summarize(tag + '-' + stage, runs, epochs)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=('audit', 'baseline', 'figure25', 'paired', 'position-paired',
-                                         'credit-check', 'all', 'evaluate'))
+                                         'credit-check', 'shrinkage-check', 'all', 'evaluate'))
     parser.add_argument('--tag', default='iscx-paper-study')
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--epochs', type=int, default=500)
     parser.add_argument('--train-only', action='store_true', help='Train under a legacy PyTorch environment')
     parser.add_argument('--run', type=Path, help='Path to a completed training run for the evaluate stage')
-    parser.add_argument('--baseline-run', type=Path, help='Completed released run to reuse in credit-check')
+    parser.add_argument('--baseline-run', type=Path, help='Completed released run to reuse in credit checks')
     parser.add_argument('--position-selection', type=Path,
                         help='Existing position-window selection JSON for position-paired')
     args = parser.parse_args()
@@ -276,8 +281,9 @@ def main():
         parser.error('Use a valid tag, training seed and positive epoch count')
     if (args.stage == 'evaluate') != (args.run is not None):
         parser.error('--run is required only for the evaluate stage')
-    if (args.stage == 'credit-check') != (args.baseline_run is not None):
-        parser.error('--baseline-run is required only for the credit-check stage')
+    credit_checks = {'credit-check': 'per-trace', 'shrinkage-check': 'paired-shrinkage'}
+    if (args.stage in credit_checks) != (args.baseline_run is not None):
+        parser.error('--baseline-run is required only for credit-check and shrinkage-check')
     if args.position_selection is not None and args.stage != 'position-paired':
         parser.error('--position-selection is available only with position-paired')
 
@@ -290,8 +296,9 @@ def main():
         return
     if not torch.cuda.is_available():
         parser.error('Policy training needs a CUDA GPU. Use the audit or evaluate stage on CPU.')
-    if args.stage == 'credit-check':
-        check_credit_assignment(args.tag, args.baseline_run, args.seed, args.epochs, provenance, args.train_only)
+    if args.stage in credit_checks:
+        check_credit_assignment(args.tag, args.baseline_run, args.seed, args.epochs, provenance, args.train_only,
+                                credit_checks[args.stage], args.stage)
         return
     selection = None
     if args.stage == 'position-paired':

@@ -13,6 +13,9 @@ import sys
 from run_author_iscx import ROOT, replace_once
 
 
+CREDIT_MODES = ('released', 'per-trace', 'paired-shrinkage')
+
+
 def assign_credit_per_trace(agent):
     agent = replace_once(agent, 'batch_overhead = 0',
                          'batch_overhead = np.zeros(clip_batch_np.shape[0], dtype=np.int64)')
@@ -78,6 +81,38 @@ def log_policy_change(agent):
                         '"policy_surrogate", "last_batch_gradient_l2", "relative_epoch_parameter_change", "samples"')
 
 
+def pair_rollouts(agent, work, record_objective):
+    shutil.copy2(Path(__file__).with_name('iscx_paired_baseline.py'), work)
+    agent = 'from iscx_paired_baseline import paired_shrinkage_advantage\n' + agent
+    agent = replace_once(agent, 'def select_combo(self, mode):', 'def select_combo(self, mode, count=None):')
+    agent = replace_once(agent, 'size=(self.rl_batch, 1)',
+                         'size=(self.rl_batch if count is None else count, 1)')
+    agent = replace_once(agent, '                combo, log_p_combo = self.select_combo(mode=\'train\')',
+                         '                rollouts = clip_batch.repeat_interleave(2, dim=0)\n'
+                         '                target_rows = target_batch.repeat_interleave(2, dim=0)\n'
+                         '                direction_rows = train_direction.repeat_interleave(2, dim=0)\n'
+                         '                combo, log_p_combo = self.select_combo(mode="train", count=len(rollouts))')
+    agent = replace_once(agent, 'self.apply_patch(combo, clip_batch, train_direction)',
+                         'self.apply_patch(combo, rollouts, direction_rows)')
+    agent = replace_once(agent, 'output_tensor = self.model(new_clip_batch)',
+                         'with torch.no_grad():\n'
+                         '                    output_tensor = self.model(new_clip_batch)')
+    agent = replace_once(agent, 'index=target_batch)', 'index=target_rows)')
+    agent = replace_once(agent, 'len(clip_batch) * overhead', 'len(rollouts) * overhead')
+    agent = replace_once(agent, 'new_clip_batch.float() - clip_batch.float()',
+                         'new_clip_batch.float() - rollouts.float()')
+    agent = replace_once(agent, 'norm_factor = torch.norm(clip_batch.float(), p=2, dim=-1)',
+                         'norm_factor = torch.norm(rollouts.float(), p=2, dim=-1)')
+    agent = replace_once(agent, 'log_p_combo[:len(clip_batch)].sum(dim=1) * total_loss_value.detach()',
+                         'log_p_combo.sum(dim=1) * paired_shrinkage_advantage(total_loss_value)')
+    if record_objective:
+        agent = replace_once(agent, '"original_test_class_accuracy"))',
+                             '"original_test_class_accuracy", "training_rollouts"))')
+        agent = replace_once(agent, 'samples, acc, overhead, avg_acc))',
+                             'samples, acc, overhead, avg_acc, 2 * samples))')
+    return agent
+
+
 def prepare(source, work, epochs, record_objective=False, credit_assignment='released', position_selection=None,
             track_policy_change=False):
     work.mkdir()
@@ -116,7 +151,7 @@ def prepare(source, work, epochs, record_objective=False, credit_assignment='rel
                          "                torch.save(weights, model_save_dir + f'epoch-{now_epoch + 1:04d}.pth')\n"
                          "                print(f'Epoch {now_epoch + 1}: App-Net accuracy = {acc:.2%}, "
                          "estimated overhead = {overhead:.4%}', flush=True)")
-    if credit_assignment == 'per-trace':
+    if credit_assignment != 'released':
         agent = assign_credit_per_trace(agent)
     if position_selection is not None:
         from iscx_position_rules import load_position_rules
@@ -135,6 +170,8 @@ def prepare(source, work, epochs, record_objective=False, credit_assignment='rel
         agent = log_objective(agent)
     if track_policy_change:
         agent = log_policy_change(agent)
+    if credit_assignment == 'paired-shrinkage':
+        agent = pair_rollouts(agent, work, record_objective)
     for name, code in (('train_securitas.py', entry), ('BSCAttack_agents.py', agent)):
         compile(code, name, 'exec')
         (work / name).write_text(code, encoding='utf-8')
@@ -148,7 +185,7 @@ def main():
     parser.add_argument('--batch-size', type=int, default=256)
     parser.add_argument('--log-objective', action='store_true')
     parser.add_argument('--track-policy-change', action='store_true')
-    parser.add_argument('--credit-assignment', choices=('released', 'per-trace'), default='released')
+    parser.add_argument('--credit-assignment', choices=CREDIT_MODES, default='released')
     parser.add_argument('--position-selection', type=Path)
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--prepare-only', action='store_true')
