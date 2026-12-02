@@ -20,6 +20,22 @@
 从项目根目录开始。使用系统已有的 CUDA PyTorch，常规项目依赖用 `requirements.txt` 安装。脚本会通过 GitHub 下载并校验缺失的作者公开输入。
 
 ```bash
+git pull --ff-only
+python -u run_iscx_paper_study.py position-paired --seed 19 --tag h800-position-500
+```
+
+两组均用随机种子 19 初始化并训练 500 轮，批大小均为 256。公开版沿用作者训练逻辑。改进版沿用历史对照的首包大小分组、相对父模板发生变化的位置和这些位置的动作，其余动作由当前策略生成。它在训练和评估时都应用同一套固定规则。逐流损失负责给本条流量采样的动作序列分配更新权重。结果反映这两个改动的综合效果。
+
+如存在 `results/v100-20261202-172115-s19-suite/selection.json`，脚本使用之前 H800 的选择记录。新服务器可以用已发布的种子 19 策略和训练／验证选择流程重建规则，也可使用 `--position-selection` 指定已保存的选择 JSON。运行目录保存实际使用的原始选择文件和 SHA-256。历史 **22.00%** 是位置优先离线变体在 406 条去重测试会话上的固定 App-Net 平均准确率。当时从 V100 第 500 轮权重出发，先选动作模板，再直接评估。当前训练版从头训练，需要单独测量。
+
+- `results/<tag>-b256-s19-released/` 与 `results/<tag>-b256-s19-position-per-trace/` 分别保存两组日志、参数、策略权重和逐轮 `training/training_metrics.csv`。
+- `results/<tag>-epoch-curves.csv` 合并两组每轮数据，含 25 轮滑动平均损失。每轮的 App-Net 准确率、类别平均准确率和带宽由作者测试流程记录。
+- `results/<tag>-loss-windows.csv` 每 50 轮汇总损失的均值、标准差和范围。用这些记录观察是否下降以及后期是否稳定。
+- `results/<tag>-position-paired-paper-study.csv` 对比第 500 轮的固定种子评估。两个运行目录分别保留三个固定评估种子的逐检查点结果。公开测试集和去重子集单独汇总。
+
+### 单独复现批大小和逐流损失对照
+
+```bash
 python -u run_iscx_paper_study.py audit
 python -u run_iscx_paper_study.py all --tag iscx-paper-01
 ```

@@ -2,11 +2,13 @@
 
 import argparse
 import csv
+import hashlib
 import json
+import math
 from pathlib import Path
 import platform
 import re
-from statistics import mean
+from statistics import mean, pstdev
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -15,6 +17,7 @@ import numpy as np
 import torch
 
 from compare_iscx_templates import MetadataUnpickler, evaluate, load_experiment, make_templates, metrics
+from iscx_position_rules import apply_position_rules, load_position_rules
 from run_h800_from_github import FILES, REVISION, ROOT, UPSTREAM, fetch_file
 
 
@@ -64,23 +67,32 @@ def save_csv(path, fields, values):
         staging.replace(path)
 
 
-def train(tag, batch, seed, epochs, credit, provenance):
-    name = f'{tag}-b{batch}-s{seed}-{credit}'
+def train(tag, batch, seed, epochs, credit, provenance, position_selection=None):
+    method = 'position-per-trace' if position_selection is not None else credit
+    name = f'{tag}-b{batch}-s{seed}-{method}'
     run = ROOT / 'results' / name
     configuration = {
         'epochs': epochs, 'batch_size': batch, 'training_seed': seed, 'learning_rate': 0.001,
         'action_length': 204, 'steps': 1, 'split_ratio': 0.7,
         'loss_weights': [0.6, 0.2, 0.2], 'credit_assignment': credit, **provenance,
     }
+    configuration['runner_sha256'] = hashlib.sha256((ROOT / 'run_author_gpu.py').read_bytes()).hexdigest()
+    if position_selection is not None:
+        configuration['position_selection_sha256'] = hashlib.sha256(position_selection.read_bytes()).hexdigest()
+        configuration['position_rule_code_sha256'] = hashlib.sha256(
+            (ROOT / 'iscx_position_rules.py').read_bytes()).hexdigest()
     manifest_path = run / 'condition_audit.json'
     if run.exists():
         if manifest_path.is_file() and json.loads(manifest_path.read_text(encoding='utf-8')) == configuration:
             print(f'Reusing completed training run {name}', flush=True)
             return run
         raise FileExistsError(f'{run} already exists with incomplete or different settings. Use a new tag.')
-    subprocess.run([sys.executable, '-u', str(ROOT / 'run_author_gpu.py'), '--name', name,
-                    '--batch-size', str(batch), '--epochs', str(epochs), '--seed', str(seed),
-                    '--log-objective', '--credit-assignment', credit], cwd=ROOT, check=True)
+    command = [sys.executable, '-u', str(ROOT / 'run_author_gpu.py'), '--name', name,
+               '--batch-size', str(batch), '--epochs', str(epochs), '--seed', str(seed),
+               '--log-objective', '--credit-assignment', credit]
+    if position_selection is not None:
+        command.extend(['--position-selection', str(position_selection)])
+    subprocess.run(command, cwd=ROOT, check=True)
     save_json(manifest_path, configuration)
     return run
 
@@ -112,6 +124,9 @@ def replay(run):
     if len(labels) != 500 or len(keep) != 406:
         raise ValueError(f'Public dataset failed the expected 500/406 check: {len(labels)}/{len(keep)}')
     rows = []
+    position_selection = run / 'cuda-source' / 'position_selection.json'
+    rules = load_position_rules(position_selection) if position_selection.is_file() else None
+    first_packets = lengths[:, 0].numpy()
 
     def record(epoch, seed, outcome):
         for split, indices in subsets.items():
@@ -127,7 +142,10 @@ def replay(run):
         bank, _ = make_templates(actor)
         for seed in EVAL_SEEDS:
             starts = np.random.RandomState(seed).randint(0, len(bank), size=len(labels))
-            record(epoch, seed, evaluate(net, actor, lengths, directions, labels, bank[starts],
+            actions = bank[starts]
+            if rules is not None:
+                actions = apply_position_rules(actions, first_packets, rules)
+            record(epoch, seed, evaluate(net, actor, lengths, directions, labels, actions,
                                          seed=seed, stable=True))
         first = rows[-2 * len(EVAL_SEEDS)]
         print(f'Replayed {run.name}, epoch {epoch}, {first["sessions"]} full-test sessions', flush=True)
@@ -157,19 +175,74 @@ def summarize(tag, runs, epochs):
     print(f'Study summary: {output}', flush=True)
 
 
+def get_position_selection(tag, path):
+    if path is not None:
+        path = path.resolve()
+        load_position_rules(path)
+        return path
+    results = ROOT / 'results'
+    historical = results / 'v100-20261202-172115-s19-suite' / 'selection.json'
+    if historical.is_file():
+        load_position_rules(historical)
+        return historical
+
+    parent = f'{tag}-position-parent'
+    windows = f'{tag}-position-windows'
+    parent_selection = results / parent / 'selection.json'
+    selection = results / windows / 'selection.json'
+    if not parent_selection.is_file() and not selection.is_file():
+        anchor = ROOT / 'checkpoints' / 'v100-s19-epoch-0500-actions.json'
+        subprocess.run([sys.executable, '-u', 'compare_iscx_templates.py', '--name', parent,
+                        '--anchor', str(anchor), '--stable-search', '--selection-only'], cwd=ROOT, check=True)
+    if not selection.is_file():
+        subprocess.run([sys.executable, '-u', 'compare_iscx_windows.py', '--name', windows,
+                        '--parent', str(parent_selection), '--selection-only', '--keep-budget-miss'],
+                       cwd=ROOT, check=True)
+    load_position_rules(selection)
+    return selection
+
+
+def report_training_curves(tag, runs, epochs):
+    trajectory, windows = [], []
+    for _, method, run in runs:
+        with (run / 'training' / 'training_metrics.csv').open(encoding='utf-8', newline='') as handle:
+            rows = list(csv.DictReader(handle))
+        objectives = [float(row['objective']) for row in rows]
+        if ([int(row['epoch']) for row in rows] != list(range(1, epochs + 1))
+                or not all(math.isfinite(value) for value in objectives)):
+            raise ValueError(f'Incomplete or nonfinite training history in {run}')
+        for index, row in enumerate(rows):
+            trajectory.append({'method': method, **row,
+                               'objective_rolling_25': mean(objectives[max(0, index - 24):index + 1])})
+        for start in range(0, epochs, 50):
+            values = objectives[start:start + 50]
+            windows.append({'method': method, 'start_epoch': start + 1, 'end_epoch': start + len(values),
+                            'mean_objective': mean(values), 'std_objective': pstdev(values),
+                            'min_objective': min(values), 'max_objective': max(values)})
+    for suffix, rows in (('epoch-curves', trajectory), ('loss-windows', windows)):
+        output = ROOT / 'results' / f'{tag}-{suffix}.csv'
+        fields = tuple(dict.fromkeys(key for row in rows for key in row))
+        save_csv(output, fields, rows)
+        print(f'Training record: {output}', flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('stage', choices=('audit', 'baseline', 'figure25', 'paired', 'all', 'evaluate'))
+    parser.add_argument('stage', choices=('audit', 'baseline', 'figure25', 'paired', 'position-paired', 'all', 'evaluate'))
     parser.add_argument('--tag', default='iscx-paper-study')
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--epochs', type=int, default=500)
     parser.add_argument('--train-only', action='store_true', help='Train under a legacy PyTorch environment')
     parser.add_argument('--run', type=Path, help='Path to a completed training run for the evaluate stage')
+    parser.add_argument('--position-selection', type=Path,
+                        help='Existing position-window selection JSON for position-paired')
     args = parser.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.tag) or not 0 <= args.seed < 2**32 or args.epochs < 1:
         parser.error('Use a valid tag, training seed and positive epoch count')
     if (args.stage == 'evaluate') != (args.run is not None):
         parser.error('--run is required only for the evaluate stage')
+    if args.position_selection is not None and args.stage != 'position-paired':
+        parser.error('--position-selection is available only with position-paired')
 
     provenance = audit()
     print(json.dumps(provenance, indent=2), flush=True)
@@ -180,6 +253,10 @@ def main():
         return
     if not torch.cuda.is_available():
         parser.error('Policy training needs a CUDA GPU. Use the audit or evaluate stage on CPU.')
+    selection = None
+    if args.stage == 'position-paired':
+        selection = get_position_selection(args.tag, args.position_selection)
+        print(f'Transferring position rules from {selection}', flush=True)
     candidates = [(batch, 'released') for batch in ((256, 128, 512) if args.stage in ('figure25', 'all') else (256,))]
     if args.stage in ('paired', 'all'):
         candidates.append((256, 'per-trace'))
@@ -187,8 +264,11 @@ def main():
     for batch, credit in candidates:
         run = train(args.tag, batch, args.seed, args.epochs, credit, provenance)
         runs.append((batch, credit, run))
-        if not args.train_only:
-            replay(run)
+    if selection is not None:
+        run = train(args.tag, 256, args.seed, args.epochs, 'per-trace', provenance, selection)
+        runs.append((256, 'position-per-trace', run))
+    if args.stage in ('paired', 'position-paired'):
+        report_training_curves(args.tag, runs, args.epochs)
     if not args.train_only:
         summarize(args.tag + '-' + args.stage, runs, args.epochs)
 

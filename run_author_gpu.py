@@ -49,12 +49,15 @@ def log_objective(agent):
                         '            with open(model_save_dir + "training_metrics.csv", "a", newline="") as training_log:\n'
                         '                writer = csv.writer(training_log)\n'
                         '                if now_epoch == 0:\n'
-                        '                    writer.writerow(("epoch", "objective", "correct_confidence", "normalized_l2", "byte_ratio", "policy_surrogate", "samples", "original_test_accuracy", "original_test_overhead"))\n'
-                        '                writer.writerow((now_epoch + 1, *training_metrics, samples, acc, overhead))\n'
+                        '                    writer.writerow(("epoch", "objective", "correct_confidence", "normalized_l2", "byte_ratio", "policy_surrogate", "samples", "original_test_accuracy", "original_test_overhead", "original_test_class_accuracy"))\n'
+                        '                writer.writerow((now_epoch + 1, *training_metrics, samples, acc, overhead, avg_acc))\n'
+                        '            if now_epoch == 0 or (now_epoch + 1) % 25 == 0:\n'
+                        '                print(f"Epoch {now_epoch + 1}: objective = {training_metrics[0]:.6f}, "\n'
+                        '                      f"App-Net = {acc:.2%}, overhead = {overhead:.4%}", flush=True)\n'
                         '            f.flush()\n')
 
 
-def prepare(source, work, epochs, record_objective=False, credit_assignment='released'):
+def prepare(source, work, epochs, record_objective=False, credit_assignment='released', position_selection=None):
     work.mkdir()
     for name in ('iscx_data.py', 'model.py', 'utils.py'):
         shutil.copy2(source / name, work / name)
@@ -93,6 +96,19 @@ def prepare(source, work, epochs, record_objective=False, credit_assignment='rel
                          "estimated overhead = {overhead:.4%}', flush=True)")
     if credit_assignment == 'per-trace':
         agent = assign_credit_per_trace(agent)
+    if position_selection is not None:
+        from iscx_position_rules import load_position_rules
+
+        load_position_rules(position_selection)
+        shutil.copy2(Path(__file__).with_name('iscx_position_rules.py'), work)
+        shutil.copy2(position_selection, work / 'position_selection.json')
+        agent = ('from pathlib import Path\n'
+                 'from iscx_position_rules import apply_position_rules, load_position_rules\n'
+                 'position_rules = load_position_rules(Path(__file__).with_name("position_selection.json"))\n'
+                 + agent)
+        line = '        clip_batch_np = clip_batch.cpu().numpy()'
+        agent = replace_once(agent, line, line + '\n'
+                             '        combo = apply_position_rules(combo, clip_batch_np[:, 0], position_rules)')
     if record_objective:
         agent = log_objective(agent)
     for name, code in (('train_securitas.py', entry), ('BSCAttack_agents.py', agent)):
@@ -108,6 +124,7 @@ def main():
     parser.add_argument('--batch-size', type=int, default=256)
     parser.add_argument('--log-objective', action='store_true')
     parser.add_argument('--credit-assignment', choices=('released', 'per-trace'), default='released')
+    parser.add_argument('--position-selection', type=Path)
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--prepare-only', action='store_true')
     args = parser.parse_args()
@@ -122,7 +139,8 @@ def main():
     output = ROOT / 'results' / args.name
     output.mkdir(parents=True, exist_ok=False)
     code = output / 'cuda-source'
-    milestones = prepare(source, code, args.epochs, args.log_objective, args.credit_assignment)
+    milestones = prepare(source, code, args.epochs, args.log_objective, args.credit_assignment,
+                         args.position_selection)
     command = [sys.executable, '-u', str(code / 'train_securitas.py'), '--gpu', '0',
                '--data', str(data), '--checkpoint', str(proxy), '--epochs', str(args.epochs),
                '--batch-size', str(args.batch_size), '--lr', '0.001', '--seed', str(args.seed),
@@ -131,6 +149,7 @@ def main():
     (output / 'run.json').write_text(json.dumps({'command': command, 'checkpoints': milestones,
         'cuda_visible_devices': os.environ.get('CUDA_VISIBLE_DEVICES'),
         'credit_assignment': args.credit_assignment, 'training_objective_recorded': args.log_objective,
+        'position_selection': str(args.position_selection.resolve()) if args.position_selection else None,
         'evaluation_split': 'author test split, kept for baseline comparison'}, indent=2), encoding='utf-8')
     print(f'Results directory: {output}', flush=True)
     if args.prepare_only:

@@ -19,10 +19,10 @@ git -C upstream/Securitas-main checkout --detach 8abb07184976e2c923d5e44c3001880
 ### 对照论文图 25 和改进策略
 
 ```bash
-python -u run_iscx_paper_study.py all --tag iscx-paper-01
+python -u run_iscx_paper_study.py position-paired --seed 19 --tag h800-position-500
 ```
 
-公开版分别用批大小 128、256 和 512 各跑 500 轮，再以批大小 256 运行逐流损失版本。脚本保存逐轮训练损失和固定种子评估结果。运行参数、论文表 2 的数据差异和结果解释见 [复现条件](docs/PAPER_REPRODUCTION.md)。
+只训练公开版和首包分组＋位置优先训练版，各用批大小 256 跑 500 轮。两组逐轮记录损失、准确率和带宽。位置优先训练版将已选窗口规则用于训练和评估，并按每条流量的损失更新策略。历史对照、输出文件和论文条件见 [复现条件](docs/PAPER_REPRODUCTION.md)。
 
 ### GitHub 下载后运行完整对照
 
