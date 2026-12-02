@@ -68,7 +68,9 @@ def save_csv(path, fields, values):
 
 
 def train(tag, batch, seed, epochs, credit, provenance, position_selection=None, track_policy_change=False):
-    method = 'position-per-trace' if position_selection is not None else credit
+    method = credit
+    if position_selection is not None:
+        method = 'position-only' if credit == 'released' else f'position-{credit}'
     name = f'{tag}-b{batch}-s{seed}-{method}'
     run = ROOT / 'results' / name
     configuration = {
@@ -240,25 +242,28 @@ def report_training_curves(tag, runs, epochs):
 
 
 def check_credit_assignment(tag, baseline, seed, epochs, provenance, train_only,
-                            credit='per-trace', stage='credit-check'):
+                            credit='per-trace', stage='credit-check', position_selection=None):
     baseline = baseline.resolve()
     reference = json.loads((baseline / 'condition_audit.json').read_text(encoding='utf-8'))
     required = {
         'credit_assignment': 'released', 'training_seed': seed, 'batch_size': 256,
         'learning_rate': 0.001, 'action_length': 204, 'steps': 1, 'split_ratio': 0.7,
         'loss_weights': [0.6, 0.2, 0.2], 'source_sha256': provenance['source_sha256'],
-        'environment': provenance['environment'],
     }
     mismatches = [key for key, value in required.items() if reference.get(key) != value]
     if mismatches or 'position_selection_sha256' in reference:
         raise ValueError(f'Choose a matching released baseline. Incompatible conditions: {mismatches}')
+    if reference['environment'] != provenance['environment']:
+        print('Recorded runtime environments differ. Treat this as a cross-environment comparison.', flush=True)
     read_training_history(baseline, epochs)
     if not train_only and not (baseline / 'training' / f'epoch-{epochs:04d}.pth').is_file():
         raise FileNotFoundError(f'Reference needs a saved checkpoint at epoch {epochs}. '
                                 'Use a saved epoch or --train-only to compare loss curves alone.')
-    print(f'Reusing released baseline from {baseline}. Training {credit}.', flush=True)
-    candidate = train(tag, 256, seed, epochs, credit, provenance, track_policy_change=True)
-    runs = [(256, 'released', baseline), (256, credit, candidate)]
+    method = 'position-only' if position_selection is not None else credit
+    print(f'Reusing released baseline from {baseline}. Training {method}.', flush=True)
+    candidate = train(tag, 256, seed, epochs, credit, provenance, position_selection=position_selection,
+                      track_policy_change=True)
+    runs = [(256, 'released', baseline), (256, method, candidate)]
     report_training_curves(tag, runs, epochs)
     if not train_only:
         summarize(tag + '-' + stage, runs, epochs)
@@ -267,7 +272,7 @@ def check_credit_assignment(tag, baseline, seed, epochs, provenance, train_only,
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('stage', choices=('audit', 'baseline', 'figure25', 'paired', 'position-paired',
-                                         'credit-check', 'shrinkage-check', 'all', 'evaluate'))
+                                         'credit-check', 'position-check', 'shrinkage-check', 'all', 'evaluate'))
     parser.add_argument('--tag', default='iscx-paper-study')
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--epochs', type=int, default=500)
@@ -275,17 +280,20 @@ def main():
     parser.add_argument('--run', type=Path, help='Path to a completed training run for the evaluate stage')
     parser.add_argument('--baseline-run', type=Path, help='Completed released run to reuse in credit checks')
     parser.add_argument('--position-selection', type=Path,
-                        help='Existing position-window selection JSON for position-paired')
+                        help='Existing position-window selection JSON for position-paired or position-check')
     args = parser.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.tag) or not 0 <= args.seed < 2**32 or args.epochs < 1:
         parser.error('Use a valid tag, training seed and positive epoch count')
     if (args.stage == 'evaluate') != (args.run is not None):
         parser.error('--run is required only for the evaluate stage')
-    credit_checks = {'credit-check': 'per-trace', 'shrinkage-check': 'paired-shrinkage'}
+    credit_checks = {'credit-check': 'per-trace', 'position-check': 'released',
+                     'shrinkage-check': 'paired-shrinkage'}
     if (args.stage in credit_checks) != (args.baseline_run is not None):
-        parser.error('--baseline-run is required only for credit-check and shrinkage-check')
-    if args.position_selection is not None and args.stage != 'position-paired':
-        parser.error('--position-selection is available only with position-paired')
+        parser.error('--baseline-run is required only for credit-check, position-check and shrinkage-check')
+    if args.stage == 'position-check' and args.position_selection is None:
+        parser.error('position-check requires --position-selection from the completed combined run')
+    if args.position_selection is not None and args.stage not in ('position-paired', 'position-check'):
+        parser.error('--position-selection is available only with position-paired or position-check')
 
     provenance = audit()
     print(json.dumps(provenance, indent=2), flush=True)
@@ -297,8 +305,9 @@ def main():
     if not torch.cuda.is_available():
         parser.error('Policy training needs a CUDA GPU. Use the audit or evaluate stage on CPU.')
     if args.stage in credit_checks:
+        selection = get_position_selection(args.tag, args.position_selection) if args.stage == 'position-check' else None
         check_credit_assignment(args.tag, args.baseline_run, args.seed, args.epochs, provenance, args.train_only,
-                                credit_checks[args.stage], args.stage)
+                                credit_checks[args.stage], args.stage, selection)
         return
     selection = None
     if args.stage == 'position-paired':
