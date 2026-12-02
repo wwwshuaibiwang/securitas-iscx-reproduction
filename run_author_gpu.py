@@ -57,7 +57,29 @@ def log_objective(agent):
                         '            f.flush()\n')
 
 
-def prepare(source, work, epochs, record_objective=False, credit_assignment='released', position_selection=None):
+def log_policy_change(agent):
+    agent = replace_once(agent, '        for tensor in self.training_data:',
+                         '        parameters = tuple(self.mind.parameters())\n'
+                         '        vectors = torch.nn.utils.parameters_to_vector\n'
+                         '        before = vectors(parameter.detach() for parameter in parameters)\n'
+                         '        for batch_index, tensor in enumerate(self.training_data, 1):')
+    agent = replace_once(agent, '                self.optimizer.step()',
+                         '                if batch_index == len(self.training_data):\n'
+                         '                    last_grad_norm = vectors(parameter.grad.detach() for parameter in parameters\n'
+                         '                                             if parameter.grad is not None).norm()\n'
+                         '                self.optimizer.step()')
+    agent = replace_once(agent,
+                         '        return (torch.stack(observed_losses).sum(dim=0) / sample_count).tolist(), sample_count',
+                         '        mean_losses = torch.stack(observed_losses).sum(dim=0) / sample_count\n'
+                         '        after = vectors(parameter.detach() for parameter in parameters)\n'
+                         '        relative_step = (after - before).norm() / before.norm().clamp_min(eps)\n'
+                         '        return torch.cat((mean_losses, last_grad_norm.reshape(1), relative_step.reshape(1))).tolist(), sample_count')
+    return replace_once(agent, '"policy_surrogate", "samples"',
+                        '"policy_surrogate", "last_batch_gradient_l2", "relative_epoch_parameter_change", "samples"')
+
+
+def prepare(source, work, epochs, record_objective=False, credit_assignment='released', position_selection=None,
+            track_policy_change=False):
     work.mkdir()
     for name in ('iscx_data.py', 'model.py', 'utils.py'):
         shutil.copy2(source / name, work / name)
@@ -111,6 +133,8 @@ def prepare(source, work, epochs, record_objective=False, credit_assignment='rel
                              '        combo = apply_position_rules(combo, clip_batch_np[:, 0], position_rules)')
     if record_objective:
         agent = log_objective(agent)
+    if track_policy_change:
+        agent = log_policy_change(agent)
     for name, code in (('train_securitas.py', entry), ('BSCAttack_agents.py', agent)):
         compile(code, name, 'exec')
         (work / name).write_text(code, encoding='utf-8')
@@ -123,6 +147,7 @@ def main():
     parser.add_argument('--epochs', type=int, default=500)
     parser.add_argument('--batch-size', type=int, default=256)
     parser.add_argument('--log-objective', action='store_true')
+    parser.add_argument('--track-policy-change', action='store_true')
     parser.add_argument('--credit-assignment', choices=('released', 'per-trace'), default='released')
     parser.add_argument('--position-selection', type=Path)
     parser.add_argument('--seed', type=int, default=2023)
@@ -130,6 +155,8 @@ def main():
     args = parser.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.name) or min(args.epochs, args.batch_size) < 1:
         parser.error('Use positive epoch and batch counts and a name containing letters, digits, underscores or hyphens')
+    if args.track_policy_change and not args.log_objective:
+        parser.error('--track-policy-change requires --log-objective')
     source = ROOT / 'upstream' / 'Securitas-main' / 'web_securitas_training'
     data = source / 'data' / 'iscx_session.pkl'
     proxy = source / 'models' / 'APP_net.pth'
@@ -140,7 +167,7 @@ def main():
     output.mkdir(parents=True, exist_ok=False)
     code = output / 'cuda-source'
     milestones = prepare(source, code, args.epochs, args.log_objective, args.credit_assignment,
-                         args.position_selection)
+                         args.position_selection, args.track_policy_change)
     command = [sys.executable, '-u', str(code / 'train_securitas.py'), '--gpu', '0',
                '--data', str(data), '--checkpoint', str(proxy), '--epochs', str(args.epochs),
                '--batch-size', str(args.batch_size), '--lr', '0.001', '--seed', str(args.seed),
@@ -149,6 +176,7 @@ def main():
     (output / 'run.json').write_text(json.dumps({'command': command, 'checkpoints': milestones,
         'cuda_visible_devices': os.environ.get('CUDA_VISIBLE_DEVICES'),
         'credit_assignment': args.credit_assignment, 'training_objective_recorded': args.log_objective,
+        'policy_change_recorded': args.track_policy_change,
         'position_selection': str(args.position_selection.resolve()) if args.position_selection else None,
         'evaluation_split': 'author test split, kept for baseline comparison'}, indent=2), encoding='utf-8')
     print(f'Results directory: {output}', flush=True)
