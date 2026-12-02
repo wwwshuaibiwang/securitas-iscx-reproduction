@@ -1,0 +1,1502 @@
+start time = Thu Dec  3 00:56:22 2026
+normal test acc = 78.800, avg_acc = 78.422
+now_epoch = 1    Thu Dec  3 00:56:23 2026
+test_acc = 41.000, avg_acc = 38.142, test_best_acc = 41.000, avg_best_acc = 38.142
+estimated overhead = 5.1579% (1748708/33903469 bytes)
+now_epoch = 2    Thu Dec  3 00:56:28 2026
+test_acc = 37.200, avg_acc = 33.050, test_best_acc = 37.200, avg_best_acc = 33.050
+estimated overhead = 5.2149% (1768022/33903469 bytes)
+now_epoch = 3    Thu Dec  3 00:56:32 2026
+test_acc = 40.400, avg_acc = 36.392, test_best_acc = 37.200, avg_best_acc = 33.050
+estimated overhead = 5.1511% (1746416/33903469 bytes)
+now_epoch = 4    Thu Dec  3 00:56:37 2026
+test_acc = 38.000, avg_acc = 33.269, test_best_acc = 37.200, avg_best_acc = 33.050
+estimated overhead = 5.2201% (1769800/33903469 bytes)
+now_epoch = 5    Thu Dec  3 00:56:41 2026
+test_acc = 36.400, avg_acc = 31.325, test_best_acc = 36.400, avg_best_acc = 31.325
+estimated overhead = 5.1995% (1762822/33903469 bytes)
+now_epoch = 6    Thu Dec  3 00:56:45 2026
+test_acc = 38.200, avg_acc = 33.988, test_best_acc = 36.400, avg_best_acc = 31.325
+estimated overhead = 5.1805% (1756386/33903469 bytes)
+now_epoch = 7    Thu Dec  3 00:56:50 2026
+test_acc = 36.000, avg_acc = 31.724, test_best_acc = 36.000, avg_best_acc = 31.724
+estimated overhead = 5.2539% (1781250/33903469 bytes)
+now_epoch = 8    Thu Dec  3 00:56:54 2026
+test_acc = 37.600, avg_acc = 32.366, test_best_acc = 36.000, avg_best_acc = 31.724
+estimated overhead = 5.2596% (1783192/33903469 bytes)
+now_epoch = 9    Thu Dec  3 00:56:58 2026
+test_acc = 36.200, avg_acc = 31.499, test_best_acc = 36.000, avg_best_acc = 31.724
+estimated overhead = 5.2924% (1794320/33903469 bytes)
+now_epoch = 10    Thu Dec  3 00:57:03 2026
+test_acc = 33.800, avg_acc = 28.987, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.3084% (1799738/33903469 bytes)
+now_epoch = 11    Thu Dec  3 00:57:07 2026
+test_acc = 35.000, avg_acc = 30.929, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.2826% (1790968/33903469 bytes)
+now_epoch = 12    Thu Dec  3 00:57:11 2026
+test_acc = 34.000, avg_acc = 30.463, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.3394% (1810252/33903469 bytes)
+now_epoch = 13    Thu Dec  3 00:57:15 2026
+test_acc = 36.200, avg_acc = 31.245, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.2838% (1791380/33903469 bytes)
+now_epoch = 14    Thu Dec  3 00:57:19 2026
+test_acc = 34.200, avg_acc = 29.973, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.3155% (1802134/33903469 bytes)
+now_epoch = 15    Thu Dec  3 00:57:24 2026
+test_acc = 38.000, avg_acc = 34.209, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.2868% (1792420/33903469 bytes)
+now_epoch = 16    Thu Dec  3 00:57:28 2026
+test_acc = 37.600, avg_acc = 32.501, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.3091% (1799974/33903469 bytes)
+now_epoch = 17    Thu Dec  3 00:57:32 2026
+test_acc = 36.000, avg_acc = 31.985, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.2674% (1785846/33903469 bytes)
+now_epoch = 18    Thu Dec  3 00:57:36 2026
+test_acc = 36.200, avg_acc = 29.582, test_best_acc = 33.800, avg_best_acc = 28.987
+estimated overhead = 5.2795% (1789942/33903469 bytes)
+now_epoch = 19    Thu Dec  3 00:57:40 2026
+test_acc = 32.800, avg_acc = 27.854, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2292% (1772882/33903469 bytes)
+now_epoch = 20    Thu Dec  3 00:57:44 2026
+test_acc = 35.000, avg_acc = 29.929, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2523% (1780696/33903469 bytes)
+now_epoch = 21    Thu Dec  3 00:57:48 2026
+test_acc = 36.400, avg_acc = 30.030, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2523% (1780718/33903469 bytes)
+now_epoch = 22    Thu Dec  3 00:57:53 2026
+test_acc = 38.200, avg_acc = 31.666, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2385% (1776034/33903469 bytes)
+now_epoch = 23    Thu Dec  3 00:57:57 2026
+test_acc = 35.400, avg_acc = 29.035, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.3083% (1799682/33903469 bytes)
+now_epoch = 24    Thu Dec  3 00:58:01 2026
+test_acc = 35.800, avg_acc = 29.239, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2794% (1789900/33903469 bytes)
+now_epoch = 25    Thu Dec  3 00:58:05 2026
+test_acc = 36.000, avg_acc = 29.302, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2426% (1777438/33903469 bytes)
+now_epoch = 26    Thu Dec  3 00:58:10 2026
+test_acc = 34.600, avg_acc = 28.426, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2960% (1795526/33903469 bytes)
+now_epoch = 27    Thu Dec  3 00:58:14 2026
+test_acc = 35.000, avg_acc = 29.961, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2623% (1784102/33903469 bytes)
+now_epoch = 28    Thu Dec  3 00:58:18 2026
+test_acc = 36.000, avg_acc = 29.736, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2477% (1779146/33903469 bytes)
+now_epoch = 29    Thu Dec  3 00:58:22 2026
+test_acc = 36.600, avg_acc = 30.649, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2065% (1765176/33903469 bytes)
+now_epoch = 30    Thu Dec  3 00:58:26 2026
+test_acc = 35.200, avg_acc = 30.072, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.1838% (1757488/33903469 bytes)
+now_epoch = 31    Thu Dec  3 00:58:31 2026
+test_acc = 34.800, avg_acc = 28.783, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2130% (1767404/33903469 bytes)
+now_epoch = 32    Thu Dec  3 00:58:35 2026
+test_acc = 37.600, avg_acc = 32.015, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.2203% (1769856/33903469 bytes)
+now_epoch = 33    Thu Dec  3 00:58:39 2026
+test_acc = 36.000, avg_acc = 30.832, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.1985% (1762466/33903469 bytes)
+now_epoch = 34    Thu Dec  3 00:58:43 2026
+test_acc = 35.200, avg_acc = 28.308, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.1601% (1749466/33903469 bytes)
+now_epoch = 35    Thu Dec  3 00:58:47 2026
+test_acc = 33.800, avg_acc = 27.573, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.1348% (1740886/33903469 bytes)
+now_epoch = 36    Thu Dec  3 00:58:51 2026
+test_acc = 33.800, avg_acc = 26.832, test_best_acc = 32.800, avg_best_acc = 27.854
+estimated overhead = 5.1796% (1756076/33903469 bytes)
+now_epoch = 37    Thu Dec  3 00:58:55 2026
+test_acc = 32.200, avg_acc = 25.330, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2049% (1764632/33903469 bytes)
+now_epoch = 38    Thu Dec  3 00:58:59 2026
+test_acc = 34.400, avg_acc = 28.720, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2250% (1771464/33903469 bytes)
+now_epoch = 39    Thu Dec  3 00:59:03 2026
+test_acc = 35.600, avg_acc = 28.944, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2552% (1781702/33903469 bytes)
+now_epoch = 40    Thu Dec  3 00:59:08 2026
+test_acc = 33.800, avg_acc = 27.347, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1951% (1761314/33903469 bytes)
+now_epoch = 41    Thu Dec  3 00:59:12 2026
+test_acc = 36.000, avg_acc = 28.134, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1939% (1760906/33903469 bytes)
+now_epoch = 42    Thu Dec  3 00:59:16 2026
+test_acc = 34.600, avg_acc = 28.448, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2486% (1779474/33903469 bytes)
+now_epoch = 43    Thu Dec  3 00:59:20 2026
+test_acc = 35.800, avg_acc = 29.195, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2293% (1772908/33903469 bytes)
+now_epoch = 44    Thu Dec  3 00:59:25 2026
+test_acc = 36.000, avg_acc = 28.938, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2581% (1782664/33903469 bytes)
+now_epoch = 45    Thu Dec  3 00:59:29 2026
+test_acc = 32.800, avg_acc = 26.945, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2625% (1784176/33903469 bytes)
+now_epoch = 46    Thu Dec  3 00:59:33 2026
+test_acc = 33.600, avg_acc = 27.174, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2623% (1784108/33903469 bytes)
+now_epoch = 47    Thu Dec  3 00:59:37 2026
+test_acc = 35.400, avg_acc = 29.192, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1946% (1761166/33903469 bytes)
+now_epoch = 48    Thu Dec  3 00:59:42 2026
+test_acc = 35.400, avg_acc = 28.837, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1740% (1754176/33903469 bytes)
+now_epoch = 49    Thu Dec  3 00:59:46 2026
+test_acc = 35.400, avg_acc = 28.487, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2504% (1780052/33903469 bytes)
+now_epoch = 50    Thu Dec  3 00:59:50 2026
+test_acc = 32.400, avg_acc = 26.277, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2687% (1786282/33903469 bytes)
+now_epoch = 51    Thu Dec  3 00:59:55 2026
+test_acc = 34.400, avg_acc = 28.341, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2468% (1778834/33903469 bytes)
+now_epoch = 52    Thu Dec  3 00:59:59 2026
+test_acc = 34.400, avg_acc = 28.116, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2737% (1787970/33903469 bytes)
+now_epoch = 53    Thu Dec  3 01:00:04 2026
+test_acc = 33.000, avg_acc = 26.894, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2911% (1793864/33903469 bytes)
+now_epoch = 54    Thu Dec  3 01:00:08 2026
+test_acc = 35.000, avg_acc = 28.903, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1901% (1759638/33903469 bytes)
+now_epoch = 55    Thu Dec  3 01:00:12 2026
+test_acc = 33.600, avg_acc = 27.116, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1795% (1756020/33903469 bytes)
+now_epoch = 56    Thu Dec  3 01:00:16 2026
+test_acc = 32.600, avg_acc = 25.978, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1734% (1753956/33903469 bytes)
+now_epoch = 57    Thu Dec  3 01:00:20 2026
+test_acc = 34.200, avg_acc = 28.256, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.2172% (1768802/33903469 bytes)
+now_epoch = 58    Thu Dec  3 01:00:24 2026
+test_acc = 33.400, avg_acc = 27.016, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1920% (1760272/33903469 bytes)
+now_epoch = 59    Thu Dec  3 01:00:28 2026
+test_acc = 33.200, avg_acc = 26.594, test_best_acc = 32.200, avg_best_acc = 25.330
+estimated overhead = 5.1494% (1745810/33903469 bytes)
+now_epoch = 60    Thu Dec  3 01:00:32 2026
+test_acc = 31.400, avg_acc = 25.256, test_best_acc = 31.400, avg_best_acc = 25.256
+estimated overhead = 5.1882% (1758990/33903469 bytes)
+now_epoch = 61    Thu Dec  3 01:00:36 2026
+test_acc = 32.800, avg_acc = 25.888, test_best_acc = 31.400, avg_best_acc = 25.256
+estimated overhead = 5.2514% (1780402/33903469 bytes)
+now_epoch = 62    Thu Dec  3 01:00:41 2026
+test_acc = 31.000, avg_acc = 24.668, test_best_acc = 31.000, avg_best_acc = 24.668
+estimated overhead = 5.2535% (1781128/33903469 bytes)
+now_epoch = 63    Thu Dec  3 01:00:45 2026
+test_acc = 30.000, avg_acc = 24.113, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2293% (1772930/33903469 bytes)
+now_epoch = 64    Thu Dec  3 01:00:49 2026
+test_acc = 30.600, avg_acc = 24.528, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2296% (1773000/33903469 bytes)
+now_epoch = 65    Thu Dec  3 01:00:53 2026
+test_acc = 31.600, avg_acc = 25.188, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2140% (1767732/33903469 bytes)
+now_epoch = 66    Thu Dec  3 01:00:57 2026
+test_acc = 30.600, avg_acc = 24.549, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.1757% (1754742/33903469 bytes)
+now_epoch = 67    Thu Dec  3 01:01:01 2026
+test_acc = 34.400, avg_acc = 27.156, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.1984% (1762448/33903469 bytes)
+now_epoch = 68    Thu Dec  3 01:01:05 2026
+test_acc = 32.000, avg_acc = 25.122, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2094% (1766182/33903469 bytes)
+now_epoch = 69    Thu Dec  3 01:01:09 2026
+test_acc = 33.200, avg_acc = 26.709, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2131% (1767418/33903469 bytes)
+now_epoch = 70    Thu Dec  3 01:01:13 2026
+test_acc = 33.600, avg_acc = 27.461, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.1935% (1760780/33903469 bytes)
+now_epoch = 71    Thu Dec  3 01:01:17 2026
+test_acc = 33.800, avg_acc = 27.787, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.1988% (1762570/33903469 bytes)
+now_epoch = 72    Thu Dec  3 01:01:21 2026
+test_acc = 33.400, avg_acc = 27.007, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2811% (1790490/33903469 bytes)
+now_epoch = 73    Thu Dec  3 01:01:25 2026
+test_acc = 31.600, avg_acc = 25.184, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2617% (1783882/33903469 bytes)
+now_epoch = 74    Thu Dec  3 01:01:30 2026
+test_acc = 33.800, avg_acc = 27.190, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2947% (1795100/33903469 bytes)
+now_epoch = 75    Thu Dec  3 01:01:34 2026
+test_acc = 32.400, avg_acc = 25.392, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3214% (1804148/33903469 bytes)
+now_epoch = 76    Thu Dec  3 01:01:38 2026
+test_acc = 33.800, avg_acc = 27.554, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3041% (1798274/33903469 bytes)
+now_epoch = 77    Thu Dec  3 01:01:42 2026
+test_acc = 33.600, avg_acc = 26.941, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3506% (1814038/33903469 bytes)
+now_epoch = 78    Thu Dec  3 01:01:46 2026
+test_acc = 35.400, avg_acc = 28.607, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3349% (1808722/33903469 bytes)
+now_epoch = 79    Thu Dec  3 01:01:50 2026
+test_acc = 32.400, avg_acc = 25.967, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3162% (1802388/33903469 bytes)
+now_epoch = 80    Thu Dec  3 01:01:54 2026
+test_acc = 34.600, avg_acc = 27.693, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3027% (1797814/33903469 bytes)
+now_epoch = 81    Thu Dec  3 01:01:58 2026
+test_acc = 32.400, avg_acc = 25.878, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2984% (1796340/33903469 bytes)
+now_epoch = 82    Thu Dec  3 01:02:02 2026
+test_acc = 34.400, avg_acc = 27.961, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2897% (1793380/33903469 bytes)
+now_epoch = 83    Thu Dec  3 01:02:06 2026
+test_acc = 32.600, avg_acc = 26.338, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3340% (1808404/33903469 bytes)
+now_epoch = 84    Thu Dec  3 01:02:10 2026
+test_acc = 31.400, avg_acc = 25.454, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.4278% (1840218/33903469 bytes)
+now_epoch = 85    Thu Dec  3 01:02:14 2026
+test_acc = 32.200, avg_acc = 26.486, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3323% (1807840/33903469 bytes)
+now_epoch = 86    Thu Dec  3 01:02:19 2026
+test_acc = 30.600, avg_acc = 25.153, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3869% (1826332/33903469 bytes)
+now_epoch = 87    Thu Dec  3 01:02:23 2026
+test_acc = 34.000, avg_acc = 27.257, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3953% (1829198/33903469 bytes)
+now_epoch = 88    Thu Dec  3 01:02:27 2026
+test_acc = 32.800, avg_acc = 26.499, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2999% (1796866/33903469 bytes)
+now_epoch = 89    Thu Dec  3 01:02:31 2026
+test_acc = 30.400, avg_acc = 24.975, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3169% (1802616/33903469 bytes)
+now_epoch = 90    Thu Dec  3 01:02:35 2026
+test_acc = 31.000, avg_acc = 25.281, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.3105% (1800452/33903469 bytes)
+now_epoch = 91    Thu Dec  3 01:02:39 2026
+test_acc = 33.000, avg_acc = 26.675, test_best_acc = 30.000, avg_best_acc = 24.113
+estimated overhead = 5.2857% (1792020/33903469 bytes)
+now_epoch = 92    Thu Dec  3 01:02:44 2026
+test_acc = 29.000, avg_acc = 23.933, test_best_acc = 29.000, avg_best_acc = 23.933
+estimated overhead = 5.3407% (1810680/33903469 bytes)
+now_epoch = 93    Thu Dec  3 01:02:48 2026
+test_acc = 32.000, avg_acc = 26.043, test_best_acc = 29.000, avg_best_acc = 23.933
+estimated overhead = 5.3458% (1812408/33903469 bytes)
+now_epoch = 94    Thu Dec  3 01:02:52 2026
+test_acc = 30.200, avg_acc = 24.651, test_best_acc = 29.000, avg_best_acc = 23.933
+estimated overhead = 5.3444% (1811938/33903469 bytes)
+now_epoch = 95    Thu Dec  3 01:02:56 2026
+test_acc = 30.000, avg_acc = 24.601, test_best_acc = 29.000, avg_best_acc = 23.933
+estimated overhead = 5.2950% (1795188/33903469 bytes)
+now_epoch = 96    Thu Dec  3 01:03:00 2026
+test_acc = 28.400, avg_acc = 23.375, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4061% (1832860/33903469 bytes)
+now_epoch = 97    Thu Dec  3 01:03:04 2026
+test_acc = 30.200, avg_acc = 24.520, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3519% (1814482/33903469 bytes)
+now_epoch = 98    Thu Dec  3 01:03:08 2026
+test_acc = 30.200, avg_acc = 24.989, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3487% (1813384/33903469 bytes)
+now_epoch = 99    Thu Dec  3 01:03:12 2026
+test_acc = 31.400, avg_acc = 26.163, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3782% (1823402/33903469 bytes)
+now_epoch = 100    Thu Dec  3 01:03:17 2026
+test_acc = 31.600, avg_acc = 26.192, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3630% (1818244/33903469 bytes)
+now_epoch = 101    Thu Dec  3 01:03:21 2026
+test_acc = 31.400, avg_acc = 26.302, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3642% (1818636/33903469 bytes)
+now_epoch = 102    Thu Dec  3 01:03:25 2026
+test_acc = 34.400, avg_acc = 28.024, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3568% (1816152/33903469 bytes)
+now_epoch = 103    Thu Dec  3 01:03:30 2026
+test_acc = 32.800, avg_acc = 26.607, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3549% (1815500/33903469 bytes)
+now_epoch = 104    Thu Dec  3 01:03:34 2026
+test_acc = 31.200, avg_acc = 26.347, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3421% (1811162/33903469 bytes)
+now_epoch = 105    Thu Dec  3 01:03:38 2026
+test_acc = 31.400, avg_acc = 26.017, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3742% (1822026/33903469 bytes)
+now_epoch = 106    Thu Dec  3 01:03:42 2026
+test_acc = 30.400, avg_acc = 25.316, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4158% (1836148/33903469 bytes)
+now_epoch = 107    Thu Dec  3 01:03:47 2026
+test_acc = 30.800, avg_acc = 25.797, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3892% (1827130/33903469 bytes)
+now_epoch = 108    Thu Dec  3 01:03:51 2026
+test_acc = 29.800, avg_acc = 24.367, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3723% (1821388/33903469 bytes)
+now_epoch = 109    Thu Dec  3 01:03:55 2026
+test_acc = 29.400, avg_acc = 24.433, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3449% (1812122/33903469 bytes)
+now_epoch = 110    Thu Dec  3 01:03:59 2026
+test_acc = 31.400, avg_acc = 26.142, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3773% (1823080/33903469 bytes)
+now_epoch = 111    Thu Dec  3 01:04:04 2026
+test_acc = 30.400, avg_acc = 25.980, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3431% (1811510/33903469 bytes)
+now_epoch = 112    Thu Dec  3 01:04:09 2026
+test_acc = 29.400, avg_acc = 24.471, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4076% (1833364/33903469 bytes)
+now_epoch = 113    Thu Dec  3 01:04:13 2026
+test_acc = 31.200, avg_acc = 25.536, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4114% (1834658/33903469 bytes)
+now_epoch = 114    Thu Dec  3 01:04:17 2026
+test_acc = 30.400, avg_acc = 25.454, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3647% (1818820/33903469 bytes)
+now_epoch = 115    Thu Dec  3 01:04:21 2026
+test_acc = 31.200, avg_acc = 25.271, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3930% (1828418/33903469 bytes)
+now_epoch = 116    Thu Dec  3 01:04:25 2026
+test_acc = 30.400, avg_acc = 25.517, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4278% (1840198/33903469 bytes)
+now_epoch = 117    Thu Dec  3 01:04:29 2026
+test_acc = 30.200, avg_acc = 25.382, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3522% (1814574/33903469 bytes)
+now_epoch = 118    Thu Dec  3 01:04:33 2026
+test_acc = 30.800, avg_acc = 25.443, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3538% (1815110/33903469 bytes)
+now_epoch = 119    Thu Dec  3 01:04:37 2026
+test_acc = 30.800, avg_acc = 25.625, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3404% (1810594/33903469 bytes)
+now_epoch = 120    Thu Dec  3 01:04:41 2026
+test_acc = 32.000, avg_acc = 26.100, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3392% (1810186/33903469 bytes)
+now_epoch = 121    Thu Dec  3 01:04:45 2026
+test_acc = 32.000, avg_acc = 26.305, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4020% (1831468/33903469 bytes)
+now_epoch = 122    Thu Dec  3 01:04:50 2026
+test_acc = 32.000, avg_acc = 26.475, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4101% (1834224/33903469 bytes)
+now_epoch = 123    Thu Dec  3 01:04:54 2026
+test_acc = 29.600, avg_acc = 23.941, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3737% (1821856/33903469 bytes)
+now_epoch = 124    Thu Dec  3 01:04:58 2026
+test_acc = 30.400, avg_acc = 25.617, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4119% (1834816/33903469 bytes)
+now_epoch = 125    Thu Dec  3 01:05:02 2026
+test_acc = 30.200, avg_acc = 24.371, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3664% (1819386/33903469 bytes)
+now_epoch = 126    Thu Dec  3 01:05:06 2026
+test_acc = 33.200, avg_acc = 27.968, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3600% (1817236/33903469 bytes)
+now_epoch = 127    Thu Dec  3 01:05:11 2026
+test_acc = 30.600, avg_acc = 25.636, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3356% (1808958/33903469 bytes)
+now_epoch = 128    Thu Dec  3 01:05:15 2026
+test_acc = 29.200, avg_acc = 24.921, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3298% (1807000/33903469 bytes)
+now_epoch = 129    Thu Dec  3 01:05:19 2026
+test_acc = 31.600, avg_acc = 26.066, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3796% (1823866/33903469 bytes)
+now_epoch = 130    Thu Dec  3 01:05:23 2026
+test_acc = 28.800, avg_acc = 23.798, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3954% (1829214/33903469 bytes)
+now_epoch = 131    Thu Dec  3 01:05:28 2026
+test_acc = 31.800, avg_acc = 26.794, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.4419% (1844978/33903469 bytes)
+now_epoch = 132    Thu Dec  3 01:05:32 2026
+test_acc = 29.600, avg_acc = 24.696, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3469% (1812772/33903469 bytes)
+now_epoch = 133    Thu Dec  3 01:05:36 2026
+test_acc = 30.200, avg_acc = 25.647, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3486% (1813346/33903469 bytes)
+now_epoch = 134    Thu Dec  3 01:05:40 2026
+test_acc = 31.800, avg_acc = 27.101, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3637% (1818482/33903469 bytes)
+now_epoch = 135    Thu Dec  3 01:05:45 2026
+test_acc = 32.400, avg_acc = 27.260, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3399% (1810420/33903469 bytes)
+now_epoch = 136    Thu Dec  3 01:05:49 2026
+test_acc = 32.200, avg_acc = 26.686, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3544% (1815328/33903469 bytes)
+now_epoch = 137    Thu Dec  3 01:05:53 2026
+test_acc = 31.000, avg_acc = 26.349, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3484% (1813290/33903469 bytes)
+now_epoch = 138    Thu Dec  3 01:05:57 2026
+test_acc = 32.600, avg_acc = 26.802, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3435% (1811622/33903469 bytes)
+now_epoch = 139    Thu Dec  3 01:06:02 2026
+test_acc = 32.400, avg_acc = 27.295, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3301% (1807100/33903469 bytes)
+now_epoch = 140    Thu Dec  3 01:06:06 2026
+test_acc = 29.000, avg_acc = 24.120, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3138% (1801548/33903469 bytes)
+now_epoch = 141    Thu Dec  3 01:06:10 2026
+test_acc = 29.800, avg_acc = 24.819, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3369% (1809410/33903469 bytes)
+now_epoch = 142    Thu Dec  3 01:06:15 2026
+test_acc = 30.200, avg_acc = 25.586, test_best_acc = 28.400, avg_best_acc = 23.375
+estimated overhead = 5.3939% (1828716/33903469 bytes)
+now_epoch = 143    Thu Dec  3 01:06:19 2026
+test_acc = 28.200, avg_acc = 23.426, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3021% (1797590/33903469 bytes)
+now_epoch = 144    Thu Dec  3 01:06:23 2026
+test_acc = 30.400, avg_acc = 25.635, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3148% (1801906/33903469 bytes)
+now_epoch = 145    Thu Dec  3 01:06:27 2026
+test_acc = 32.400, avg_acc = 26.405, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3364% (1809234/33903469 bytes)
+now_epoch = 146    Thu Dec  3 01:06:32 2026
+test_acc = 30.800, avg_acc = 25.988, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3578% (1816484/33903469 bytes)
+now_epoch = 147    Thu Dec  3 01:06:36 2026
+test_acc = 29.600, avg_acc = 24.817, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3765% (1822820/33903469 bytes)
+now_epoch = 148    Thu Dec  3 01:06:40 2026
+test_acc = 29.400, avg_acc = 24.533, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3918% (1827992/33903469 bytes)
+now_epoch = 149    Thu Dec  3 01:06:45 2026
+test_acc = 32.000, avg_acc = 26.282, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4093% (1833952/33903469 bytes)
+now_epoch = 150    Thu Dec  3 01:06:49 2026
+test_acc = 28.800, avg_acc = 24.198, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4073% (1833260/33903469 bytes)
+now_epoch = 151    Thu Dec  3 01:06:53 2026
+test_acc = 30.000, avg_acc = 24.871, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3385% (1809926/33903469 bytes)
+now_epoch = 152    Thu Dec  3 01:06:57 2026
+test_acc = 31.800, avg_acc = 26.439, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4313% (1841388/33903469 bytes)
+now_epoch = 153    Thu Dec  3 01:07:02 2026
+test_acc = 29.000, avg_acc = 24.448, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4000% (1830782/33903469 bytes)
+now_epoch = 154    Thu Dec  3 01:07:06 2026
+test_acc = 32.600, avg_acc = 26.697, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4108% (1834450/33903469 bytes)
+now_epoch = 155    Thu Dec  3 01:07:10 2026
+test_acc = 30.800, avg_acc = 26.187, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4231% (1838632/33903469 bytes)
+now_epoch = 156    Thu Dec  3 01:07:14 2026
+test_acc = 30.200, avg_acc = 25.513, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3860% (1826024/33903469 bytes)
+now_epoch = 157    Thu Dec  3 01:07:19 2026
+test_acc = 30.400, avg_acc = 24.619, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3868% (1826328/33903469 bytes)
+now_epoch = 158    Thu Dec  3 01:07:23 2026
+test_acc = 30.000, avg_acc = 25.707, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.3985% (1830278/33903469 bytes)
+now_epoch = 159    Thu Dec  3 01:07:27 2026
+test_acc = 28.600, avg_acc = 24.721, test_best_acc = 28.200, avg_best_acc = 23.426
+estimated overhead = 5.4194% (1837380/33903469 bytes)
+now_epoch = 160    Thu Dec  3 01:07:32 2026
+test_acc = 27.800, avg_acc = 23.181, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3599% (1817192/33903469 bytes)
+now_epoch = 161    Thu Dec  3 01:07:36 2026
+test_acc = 28.800, avg_acc = 24.416, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3447% (1812032/33903469 bytes)
+now_epoch = 162    Thu Dec  3 01:07:40 2026
+test_acc = 31.600, avg_acc = 26.472, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3175% (1802822/33903469 bytes)
+now_epoch = 163    Thu Dec  3 01:07:44 2026
+test_acc = 29.800, avg_acc = 25.499, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3379% (1809744/33903469 bytes)
+now_epoch = 164    Thu Dec  3 01:07:48 2026
+test_acc = 30.400, avg_acc = 26.088, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3703% (1820710/33903469 bytes)
+now_epoch = 165    Thu Dec  3 01:07:52 2026
+test_acc = 29.400, avg_acc = 24.686, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3515% (1814352/33903469 bytes)
+now_epoch = 166    Thu Dec  3 01:07:56 2026
+test_acc = 29.600, avg_acc = 25.430, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3990% (1830432/33903469 bytes)
+now_epoch = 167    Thu Dec  3 01:08:00 2026
+test_acc = 28.400, avg_acc = 24.381, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3806% (1824198/33903469 bytes)
+now_epoch = 168    Thu Dec  3 01:08:04 2026
+test_acc = 29.800, avg_acc = 25.658, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4048% (1832418/33903469 bytes)
+now_epoch = 169    Thu Dec  3 01:08:09 2026
+test_acc = 28.200, avg_acc = 23.870, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4144% (1835660/33903469 bytes)
+now_epoch = 170    Thu Dec  3 01:08:13 2026
+test_acc = 30.000, avg_acc = 25.735, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4676% (1853694/33903469 bytes)
+now_epoch = 171    Thu Dec  3 01:08:17 2026
+test_acc = 27.800, avg_acc = 23.952, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4192% (1837310/33903469 bytes)
+now_epoch = 172    Thu Dec  3 01:08:21 2026
+test_acc = 30.800, avg_acc = 26.308, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4585% (1850616/33903469 bytes)
+now_epoch = 173    Thu Dec  3 01:08:25 2026
+test_acc = 29.400, avg_acc = 24.885, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4087% (1833742/33903469 bytes)
+now_epoch = 174    Thu Dec  3 01:08:29 2026
+test_acc = 28.800, avg_acc = 24.544, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3959% (1829390/33903469 bytes)
+now_epoch = 175    Thu Dec  3 01:08:33 2026
+test_acc = 30.200, avg_acc = 24.849, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4102% (1834248/33903469 bytes)
+now_epoch = 176    Thu Dec  3 01:08:37 2026
+test_acc = 28.200, avg_acc = 23.554, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3997% (1830678/33903469 bytes)
+now_epoch = 177    Thu Dec  3 01:08:41 2026
+test_acc = 28.800, avg_acc = 23.842, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4146% (1835750/33903469 bytes)
+now_epoch = 178    Thu Dec  3 01:08:45 2026
+test_acc = 30.800, avg_acc = 26.162, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4169% (1836520/33903469 bytes)
+now_epoch = 179    Thu Dec  3 01:08:49 2026
+test_acc = 28.600, avg_acc = 24.065, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3444% (1811930/33903469 bytes)
+now_epoch = 180    Thu Dec  3 01:08:53 2026
+test_acc = 29.800, avg_acc = 25.190, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3301% (1807092/33903469 bytes)
+now_epoch = 181    Thu Dec  3 01:08:58 2026
+test_acc = 28.800, avg_acc = 24.540, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3610% (1817552/33903469 bytes)
+now_epoch = 182    Thu Dec  3 01:09:02 2026
+test_acc = 29.200, avg_acc = 25.029, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3434% (1811592/33903469 bytes)
+now_epoch = 183    Thu Dec  3 01:09:06 2026
+test_acc = 29.400, avg_acc = 24.897, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4049% (1832440/33903469 bytes)
+now_epoch = 184    Thu Dec  3 01:09:10 2026
+test_acc = 29.000, avg_acc = 24.489, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3642% (1818644/33903469 bytes)
+now_epoch = 185    Thu Dec  3 01:09:14 2026
+test_acc = 30.200, avg_acc = 25.193, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3875% (1826542/33903469 bytes)
+now_epoch = 186    Thu Dec  3 01:09:19 2026
+test_acc = 28.400, avg_acc = 24.472, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3554% (1815672/33903469 bytes)
+now_epoch = 187    Thu Dec  3 01:09:23 2026
+test_acc = 28.400, avg_acc = 24.813, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4286% (1840478/33903469 bytes)
+now_epoch = 188    Thu Dec  3 01:09:27 2026
+test_acc = 29.600, avg_acc = 25.598, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4196% (1837420/33903469 bytes)
+now_epoch = 189    Thu Dec  3 01:09:31 2026
+test_acc = 28.400, avg_acc = 24.192, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4436% (1845586/33903469 bytes)
+now_epoch = 190    Thu Dec  3 01:09:35 2026
+test_acc = 31.200, avg_acc = 27.173, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4331% (1842010/33903469 bytes)
+now_epoch = 191    Thu Dec  3 01:09:39 2026
+test_acc = 28.800, avg_acc = 24.761, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.3809% (1824328/33903469 bytes)
+now_epoch = 192    Thu Dec  3 01:09:43 2026
+test_acc = 29.600, avg_acc = 25.242, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4035% (1831980/33903469 bytes)
+now_epoch = 193    Thu Dec  3 01:09:47 2026
+test_acc = 29.800, avg_acc = 25.785, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4064% (1832952/33903469 bytes)
+now_epoch = 194    Thu Dec  3 01:09:51 2026
+test_acc = 29.800, avg_acc = 25.023, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4300% (1840944/33903469 bytes)
+now_epoch = 195    Thu Dec  3 01:09:55 2026
+test_acc = 29.800, avg_acc = 25.625, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4234% (1838732/33903469 bytes)
+now_epoch = 196    Thu Dec  3 01:09:59 2026
+test_acc = 29.200, avg_acc = 25.361, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4156% (1836086/33903469 bytes)
+now_epoch = 197    Thu Dec  3 01:10:03 2026
+test_acc = 30.400, avg_acc = 25.913, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4237% (1838812/33903469 bytes)
+now_epoch = 198    Thu Dec  3 01:10:08 2026
+test_acc = 30.000, avg_acc = 25.635, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4429% (1845338/33903469 bytes)
+now_epoch = 199    Thu Dec  3 01:10:12 2026
+test_acc = 29.800, avg_acc = 25.196, test_best_acc = 27.800, avg_best_acc = 23.181
+estimated overhead = 5.4402% (1844408/33903469 bytes)
+now_epoch = 200    Thu Dec  3 01:10:16 2026
+test_acc = 27.400, avg_acc = 23.488, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4224% (1838394/33903469 bytes)
+now_epoch = 201    Thu Dec  3 01:10:20 2026
+test_acc = 32.000, avg_acc = 27.474, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3928% (1828350/33903469 bytes)
+now_epoch = 202    Thu Dec  3 01:10:24 2026
+test_acc = 29.600, avg_acc = 24.690, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4058% (1832748/33903469 bytes)
+now_epoch = 203    Thu Dec  3 01:10:28 2026
+test_acc = 28.000, avg_acc = 23.675, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3843% (1825460/33903469 bytes)
+now_epoch = 204    Thu Dec  3 01:10:32 2026
+test_acc = 30.000, avg_acc = 25.714, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3991% (1830492/33903469 bytes)
+now_epoch = 205    Thu Dec  3 01:10:36 2026
+test_acc = 29.600, avg_acc = 25.167, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3753% (1822402/33903469 bytes)
+now_epoch = 206    Thu Dec  3 01:10:40 2026
+test_acc = 30.400, avg_acc = 25.378, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4142% (1835600/33903469 bytes)
+now_epoch = 207    Thu Dec  3 01:10:44 2026
+test_acc = 30.200, avg_acc = 25.124, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3889% (1827016/33903469 bytes)
+now_epoch = 208    Thu Dec  3 01:10:48 2026
+test_acc = 28.000, avg_acc = 24.262, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4280% (1840294/33903469 bytes)
+now_epoch = 209    Thu Dec  3 01:10:52 2026
+test_acc = 30.800, avg_acc = 25.886, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3821% (1824710/33903469 bytes)
+now_epoch = 210    Thu Dec  3 01:10:56 2026
+test_acc = 29.200, avg_acc = 24.799, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3806% (1824198/33903469 bytes)
+now_epoch = 211    Thu Dec  3 01:11:00 2026
+test_acc = 29.600, avg_acc = 24.684, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3792% (1823732/33903469 bytes)
+now_epoch = 212    Thu Dec  3 01:11:04 2026
+test_acc = 30.400, avg_acc = 26.179, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4248% (1839200/33903469 bytes)
+now_epoch = 213    Thu Dec  3 01:11:08 2026
+test_acc = 30.200, avg_acc = 25.537, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4305% (1841136/33903469 bytes)
+now_epoch = 214    Thu Dec  3 01:11:12 2026
+test_acc = 29.400, avg_acc = 25.609, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4421% (1845070/33903469 bytes)
+now_epoch = 215    Thu Dec  3 01:11:17 2026
+test_acc = 30.600, avg_acc = 25.910, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4432% (1845424/33903469 bytes)
+now_epoch = 216    Thu Dec  3 01:11:21 2026
+test_acc = 29.600, avg_acc = 24.776, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4385% (1843838/33903469 bytes)
+now_epoch = 217    Thu Dec  3 01:11:25 2026
+test_acc = 29.400, avg_acc = 24.245, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4567% (1850008/33903469 bytes)
+now_epoch = 218    Thu Dec  3 01:11:29 2026
+test_acc = 29.400, avg_acc = 24.735, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4253% (1839376/33903469 bytes)
+now_epoch = 219    Thu Dec  3 01:11:33 2026
+test_acc = 29.000, avg_acc = 24.933, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4368% (1843266/33903469 bytes)
+now_epoch = 220    Thu Dec  3 01:11:37 2026
+test_acc = 28.200, avg_acc = 23.856, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4337% (1842204/33903469 bytes)
+now_epoch = 221    Thu Dec  3 01:11:41 2026
+test_acc = 29.600, avg_acc = 24.959, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4351% (1842678/33903469 bytes)
+now_epoch = 222    Thu Dec  3 01:11:45 2026
+test_acc = 28.600, avg_acc = 24.028, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.4296% (1840808/33903469 bytes)
+now_epoch = 223    Thu Dec  3 01:11:49 2026
+test_acc = 31.000, avg_acc = 26.869, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3794% (1823804/33903469 bytes)
+now_epoch = 224    Thu Dec  3 01:11:53 2026
+test_acc = 29.800, avg_acc = 25.338, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3689% (1820244/33903469 bytes)
+now_epoch = 225    Thu Dec  3 01:11:57 2026
+test_acc = 29.000, avg_acc = 24.291, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3842% (1825440/33903469 bytes)
+now_epoch = 226    Thu Dec  3 01:12:01 2026
+test_acc = 29.200, avg_acc = 24.607, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3953% (1829196/33903469 bytes)
+now_epoch = 227    Thu Dec  3 01:12:05 2026
+test_acc = 29.400, avg_acc = 25.445, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3813% (1824452/33903469 bytes)
+now_epoch = 228    Thu Dec  3 01:12:10 2026
+test_acc = 27.600, avg_acc = 23.911, test_best_acc = 27.400, avg_best_acc = 23.488
+estimated overhead = 5.3796% (1823866/33903469 bytes)
+now_epoch = 229    Thu Dec  3 01:12:14 2026
+test_acc = 26.600, avg_acc = 23.319, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.3905% (1827582/33903469 bytes)
+now_epoch = 230    Thu Dec  3 01:12:18 2026
+test_acc = 27.400, avg_acc = 23.711, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4287% (1840530/33903469 bytes)
+now_epoch = 231    Thu Dec  3 01:12:22 2026
+test_acc = 29.000, avg_acc = 25.050, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4485% (1847236/33903469 bytes)
+now_epoch = 232    Thu Dec  3 01:12:26 2026
+test_acc = 28.800, avg_acc = 24.055, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4699% (1854484/33903469 bytes)
+now_epoch = 233    Thu Dec  3 01:12:30 2026
+test_acc = 27.800, avg_acc = 22.965, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4724% (1855324/33903469 bytes)
+now_epoch = 234    Thu Dec  3 01:12:35 2026
+test_acc = 27.000, avg_acc = 23.161, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4772% (1856946/33903469 bytes)
+now_epoch = 235    Thu Dec  3 01:12:39 2026
+test_acc = 27.200, avg_acc = 22.820, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4565% (1849934/33903469 bytes)
+now_epoch = 236    Thu Dec  3 01:12:43 2026
+test_acc = 28.600, avg_acc = 24.669, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4693% (1854266/33903469 bytes)
+now_epoch = 237    Thu Dec  3 01:12:47 2026
+test_acc = 28.400, avg_acc = 24.341, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4461% (1846412/33903469 bytes)
+now_epoch = 238    Thu Dec  3 01:12:51 2026
+test_acc = 28.000, avg_acc = 24.236, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4488% (1847320/33903469 bytes)
+now_epoch = 239    Thu Dec  3 01:12:55 2026
+test_acc = 27.800, avg_acc = 23.974, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4640% (1852480/33903469 bytes)
+now_epoch = 240    Thu Dec  3 01:12:59 2026
+test_acc = 28.400, avg_acc = 24.521, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4814% (1858394/33903469 bytes)
+now_epoch = 241    Thu Dec  3 01:13:03 2026
+test_acc = 26.800, avg_acc = 22.489, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.5057% (1866640/33903469 bytes)
+now_epoch = 242    Thu Dec  3 01:13:08 2026
+test_acc = 28.600, avg_acc = 24.818, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.5071% (1867110/33903469 bytes)
+now_epoch = 243    Thu Dec  3 01:13:12 2026
+test_acc = 27.600, avg_acc = 23.804, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4728% (1855476/33903469 bytes)
+now_epoch = 244    Thu Dec  3 01:13:16 2026
+test_acc = 28.600, avg_acc = 24.520, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4818% (1858520/33903469 bytes)
+now_epoch = 245    Thu Dec  3 01:13:20 2026
+test_acc = 29.800, avg_acc = 25.855, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4697% (1854406/33903469 bytes)
+now_epoch = 246    Thu Dec  3 01:13:24 2026
+test_acc = 29.600, avg_acc = 25.275, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4557% (1849658/33903469 bytes)
+now_epoch = 247    Thu Dec  3 01:13:28 2026
+test_acc = 28.600, avg_acc = 24.785, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4857% (1859848/33903469 bytes)
+now_epoch = 248    Thu Dec  3 01:13:32 2026
+test_acc = 28.200, avg_acc = 23.568, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4782% (1857300/33903469 bytes)
+now_epoch = 249    Thu Dec  3 01:13:36 2026
+test_acc = 28.800, avg_acc = 23.880, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4480% (1847048/33903469 bytes)
+now_epoch = 250    Thu Dec  3 01:13:40 2026
+test_acc = 28.600, avg_acc = 24.513, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4416% (1844886/33903469 bytes)
+now_epoch = 251    Thu Dec  3 01:13:44 2026
+test_acc = 28.000, avg_acc = 24.034, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4492% (1847468/33903469 bytes)
+now_epoch = 252    Thu Dec  3 01:13:48 2026
+test_acc = 27.400, avg_acc = 23.397, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4773% (1857010/33903469 bytes)
+now_epoch = 253    Thu Dec  3 01:13:52 2026
+test_acc = 27.800, avg_acc = 23.923, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4536% (1848948/33903469 bytes)
+now_epoch = 254    Thu Dec  3 01:13:56 2026
+test_acc = 29.800, avg_acc = 25.221, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4868% (1860212/33903469 bytes)
+now_epoch = 255    Thu Dec  3 01:14:00 2026
+test_acc = 28.200, avg_acc = 24.317, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4776% (1857112/33903469 bytes)
+now_epoch = 256    Thu Dec  3 01:14:04 2026
+test_acc = 29.800, avg_acc = 25.544, test_best_acc = 26.600, avg_best_acc = 23.319
+estimated overhead = 5.4659% (1853126/33903469 bytes)
+now_epoch = 257    Thu Dec  3 01:14:08 2026
+test_acc = 26.400, avg_acc = 22.434, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4606% (1851316/33903469 bytes)
+now_epoch = 258    Thu Dec  3 01:14:12 2026
+test_acc = 27.400, avg_acc = 23.200, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4497% (1847650/33903469 bytes)
+now_epoch = 259    Thu Dec  3 01:14:16 2026
+test_acc = 29.400, avg_acc = 24.916, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4838% (1859212/33903469 bytes)
+now_epoch = 260    Thu Dec  3 01:14:21 2026
+test_acc = 28.200, avg_acc = 23.976, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4670% (1853500/33903469 bytes)
+now_epoch = 261    Thu Dec  3 01:14:25 2026
+test_acc = 30.000, avg_acc = 26.506, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4524% (1848562/33903469 bytes)
+now_epoch = 262    Thu Dec  3 01:14:29 2026
+test_acc = 29.600, avg_acc = 25.535, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4370% (1843316/33903469 bytes)
+now_epoch = 263    Thu Dec  3 01:14:33 2026
+test_acc = 26.600, avg_acc = 22.886, test_best_acc = 26.400, avg_best_acc = 22.434
+estimated overhead = 5.4451% (1846074/33903469 bytes)
+now_epoch = 264    Thu Dec  3 01:14:37 2026
+test_acc = 26.200, avg_acc = 23.098, test_best_acc = 26.200, avg_best_acc = 23.098
+estimated overhead = 5.4364% (1843132/33903469 bytes)
+now_epoch = 265    Thu Dec  3 01:14:41 2026
+test_acc = 28.000, avg_acc = 24.550, test_best_acc = 26.200, avg_best_acc = 23.098
+estimated overhead = 5.3944% (1828888/33903469 bytes)
+now_epoch = 266    Thu Dec  3 01:14:45 2026
+test_acc = 27.600, avg_acc = 23.322, test_best_acc = 26.200, avg_best_acc = 23.098
+estimated overhead = 5.3594% (1817010/33903469 bytes)
+now_epoch = 267    Thu Dec  3 01:14:49 2026
+test_acc = 25.600, avg_acc = 22.045, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3563% (1815962/33903469 bytes)
+now_epoch = 268    Thu Dec  3 01:14:53 2026
+test_acc = 28.800, avg_acc = 24.531, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3362% (1809156/33903469 bytes)
+now_epoch = 269    Thu Dec  3 01:14:57 2026
+test_acc = 26.600, avg_acc = 22.889, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3504% (1813978/33903469 bytes)
+now_epoch = 270    Thu Dec  3 01:15:01 2026
+test_acc = 25.800, avg_acc = 21.847, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3428% (1811386/33903469 bytes)
+now_epoch = 271    Thu Dec  3 01:15:05 2026
+test_acc = 27.600, avg_acc = 23.701, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3887% (1826956/33903469 bytes)
+now_epoch = 272    Thu Dec  3 01:15:09 2026
+test_acc = 27.200, avg_acc = 23.161, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3521% (1814548/33903469 bytes)
+now_epoch = 273    Thu Dec  3 01:15:13 2026
+test_acc = 26.600, avg_acc = 22.655, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3562% (1815932/33903469 bytes)
+now_epoch = 274    Thu Dec  3 01:15:17 2026
+test_acc = 27.800, avg_acc = 23.084, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3457% (1812366/33903469 bytes)
+now_epoch = 275    Thu Dec  3 01:15:21 2026
+test_acc = 26.400, avg_acc = 22.862, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3360% (1809074/33903469 bytes)
+now_epoch = 276    Thu Dec  3 01:15:25 2026
+test_acc = 29.000, avg_acc = 25.211, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3973% (1829876/33903469 bytes)
+now_epoch = 277    Thu Dec  3 01:15:29 2026
+test_acc = 27.000, avg_acc = 23.290, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3860% (1826028/33903469 bytes)
+now_epoch = 278    Thu Dec  3 01:15:33 2026
+test_acc = 27.800, avg_acc = 24.022, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3286% (1806592/33903469 bytes)
+now_epoch = 279    Thu Dec  3 01:15:37 2026
+test_acc = 28.200, avg_acc = 24.185, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3646% (1818786/33903469 bytes)
+now_epoch = 280    Thu Dec  3 01:15:41 2026
+test_acc = 26.400, avg_acc = 22.633, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3621% (1817926/33903469 bytes)
+now_epoch = 281    Thu Dec  3 01:15:46 2026
+test_acc = 27.400, avg_acc = 23.916, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3922% (1828146/33903469 bytes)
+now_epoch = 282    Thu Dec  3 01:15:50 2026
+test_acc = 26.400, avg_acc = 22.278, test_best_acc = 25.600, avg_best_acc = 22.045
+estimated overhead = 5.3780% (1823316/33903469 bytes)
+now_epoch = 283    Thu Dec  3 01:15:54 2026
+test_acc = 25.400, avg_acc = 21.711, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4170% (1836562/33903469 bytes)
+now_epoch = 284    Thu Dec  3 01:15:58 2026
+test_acc = 26.800, avg_acc = 22.772, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4140% (1835538/33903469 bytes)
+now_epoch = 285    Thu Dec  3 01:16:02 2026
+test_acc = 26.800, avg_acc = 23.416, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4590% (1850802/33903469 bytes)
+now_epoch = 286    Thu Dec  3 01:16:06 2026
+test_acc = 27.600, avg_acc = 23.869, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4257% (1839504/33903469 bytes)
+now_epoch = 287    Thu Dec  3 01:16:10 2026
+test_acc = 26.000, avg_acc = 22.320, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4349% (1842608/33903469 bytes)
+now_epoch = 288    Thu Dec  3 01:16:14 2026
+test_acc = 25.600, avg_acc = 21.350, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3988% (1830376/33903469 bytes)
+now_epoch = 289    Thu Dec  3 01:16:18 2026
+test_acc = 28.600, avg_acc = 24.005, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3497% (1813748/33903469 bytes)
+now_epoch = 290    Thu Dec  3 01:16:22 2026
+test_acc = 27.600, avg_acc = 23.920, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3681% (1819980/33903469 bytes)
+now_epoch = 291    Thu Dec  3 01:16:27 2026
+test_acc = 26.600, avg_acc = 22.368, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4093% (1833930/33903469 bytes)
+now_epoch = 292    Thu Dec  3 01:16:31 2026
+test_acc = 26.600, avg_acc = 23.062, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.4142% (1835608/33903469 bytes)
+now_epoch = 293    Thu Dec  3 01:16:35 2026
+test_acc = 26.000, avg_acc = 22.473, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3777% (1823220/33903469 bytes)
+now_epoch = 294    Thu Dec  3 01:16:39 2026
+test_acc = 28.000, avg_acc = 23.901, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3410% (1810778/33903469 bytes)
+now_epoch = 295    Thu Dec  3 01:16:43 2026
+test_acc = 27.000, avg_acc = 23.112, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3516% (1814370/33903469 bytes)
+now_epoch = 296    Thu Dec  3 01:16:47 2026
+test_acc = 26.800, avg_acc = 22.995, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3431% (1811484/33903469 bytes)
+now_epoch = 297    Thu Dec  3 01:16:51 2026
+test_acc = 26.000, avg_acc = 22.558, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3064% (1799060/33903469 bytes)
+now_epoch = 298    Thu Dec  3 01:16:56 2026
+test_acc = 26.200, avg_acc = 22.442, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3384% (1809914/33903469 bytes)
+now_epoch = 299    Thu Dec  3 01:17:00 2026
+test_acc = 28.200, avg_acc = 24.011, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3215% (1804180/33903469 bytes)
+now_epoch = 300    Thu Dec  3 01:17:04 2026
+test_acc = 26.600, avg_acc = 22.768, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3274% (1806176/33903469 bytes)
+now_epoch = 301    Thu Dec  3 01:17:08 2026
+test_acc = 26.400, avg_acc = 22.749, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3174% (1802796/33903469 bytes)
+now_epoch = 302    Thu Dec  3 01:17:12 2026
+test_acc = 26.200, avg_acc = 22.569, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.2797% (1789994/33903469 bytes)
+now_epoch = 303    Thu Dec  3 01:17:16 2026
+test_acc = 26.000, avg_acc = 21.816, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3141% (1801676/33903469 bytes)
+now_epoch = 304    Thu Dec  3 01:17:20 2026
+test_acc = 26.400, avg_acc = 22.218, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3146% (1801832/33903469 bytes)
+now_epoch = 305    Thu Dec  3 01:17:24 2026
+test_acc = 27.800, avg_acc = 23.918, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.3073% (1799354/33903469 bytes)
+now_epoch = 306    Thu Dec  3 01:17:28 2026
+test_acc = 26.600, avg_acc = 23.376, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.2861% (1792158/33903469 bytes)
+now_epoch = 307    Thu Dec  3 01:17:33 2026
+test_acc = 28.200, avg_acc = 24.513, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.2921% (1794196/33903469 bytes)
+now_epoch = 308    Thu Dec  3 01:17:37 2026
+test_acc = 28.000, avg_acc = 24.242, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.2673% (1785800/33903469 bytes)
+now_epoch = 309    Thu Dec  3 01:17:41 2026
+test_acc = 26.800, avg_acc = 22.835, test_best_acc = 25.400, avg_best_acc = 21.711
+estimated overhead = 5.2839% (1791414/33903469 bytes)
+now_epoch = 310    Thu Dec  3 01:17:45 2026
+test_acc = 25.200, avg_acc = 21.887, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.2827% (1791018/33903469 bytes)
+now_epoch = 311    Thu Dec  3 01:17:49 2026
+test_acc = 26.600, avg_acc = 22.891, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3032% (1797980/33903469 bytes)
+now_epoch = 312    Thu Dec  3 01:17:53 2026
+test_acc = 27.200, avg_acc = 22.997, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3029% (1797854/33903469 bytes)
+now_epoch = 313    Thu Dec  3 01:17:57 2026
+test_acc = 26.800, avg_acc = 23.038, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3305% (1807240/33903469 bytes)
+now_epoch = 314    Thu Dec  3 01:18:01 2026
+test_acc = 25.200, avg_acc = 21.380, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3584% (1816678/33903469 bytes)
+now_epoch = 315    Thu Dec  3 01:18:05 2026
+test_acc = 27.600, avg_acc = 23.632, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3369% (1809408/33903469 bytes)
+now_epoch = 316    Thu Dec  3 01:18:09 2026
+test_acc = 26.600, avg_acc = 22.867, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3633% (1818336/33903469 bytes)
+now_epoch = 317    Thu Dec  3 01:18:14 2026
+test_acc = 25.400, avg_acc = 21.072, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3455% (1812314/33903469 bytes)
+now_epoch = 318    Thu Dec  3 01:18:18 2026
+test_acc = 25.800, avg_acc = 22.364, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3730% (1821634/33903469 bytes)
+now_epoch = 319    Thu Dec  3 01:18:22 2026
+test_acc = 26.000, avg_acc = 22.263, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3628% (1818192/33903469 bytes)
+now_epoch = 320    Thu Dec  3 01:18:26 2026
+test_acc = 25.400, avg_acc = 21.589, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3651% (1818960/33903469 bytes)
+now_epoch = 321    Thu Dec  3 01:18:31 2026
+test_acc = 27.400, avg_acc = 23.431, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3646% (1818798/33903469 bytes)
+now_epoch = 322    Thu Dec  3 01:18:35 2026
+test_acc = 27.200, avg_acc = 23.276, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3573% (1816310/33903469 bytes)
+now_epoch = 323    Thu Dec  3 01:18:39 2026
+test_acc = 27.200, avg_acc = 23.329, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3693% (1820376/33903469 bytes)
+now_epoch = 324    Thu Dec  3 01:18:43 2026
+test_acc = 26.800, avg_acc = 23.078, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3364% (1809226/33903469 bytes)
+now_epoch = 325    Thu Dec  3 01:18:48 2026
+test_acc = 26.800, avg_acc = 22.776, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3180% (1802990/33903469 bytes)
+now_epoch = 326    Thu Dec  3 01:18:52 2026
+test_acc = 27.200, avg_acc = 23.419, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3346% (1808626/33903469 bytes)
+now_epoch = 327    Thu Dec  3 01:18:56 2026
+test_acc = 25.400, avg_acc = 21.808, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3220% (1804350/33903469 bytes)
+now_epoch = 328    Thu Dec  3 01:19:00 2026
+test_acc = 28.000, avg_acc = 24.136, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3540% (1815186/33903469 bytes)
+now_epoch = 329    Thu Dec  3 01:19:05 2026
+test_acc = 27.400, avg_acc = 23.689, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.3470% (1812810/33903469 bytes)
+now_epoch = 330    Thu Dec  3 01:19:09 2026
+test_acc = 27.600, avg_acc = 24.088, test_best_acc = 25.200, avg_best_acc = 21.887
+estimated overhead = 5.4123% (1834954/33903469 bytes)
+now_epoch = 331    Thu Dec  3 01:19:13 2026
+test_acc = 24.800, avg_acc = 21.325, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3723% (1821408/33903469 bytes)
+now_epoch = 332    Thu Dec  3 01:19:18 2026
+test_acc = 27.400, avg_acc = 23.431, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3467% (1812716/33903469 bytes)
+now_epoch = 333    Thu Dec  3 01:19:22 2026
+test_acc = 26.400, avg_acc = 22.618, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3379% (1809730/33903469 bytes)
+now_epoch = 334    Thu Dec  3 01:19:26 2026
+test_acc = 25.600, avg_acc = 21.995, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3740% (1821986/33903469 bytes)
+now_epoch = 335    Thu Dec  3 01:19:30 2026
+test_acc = 25.400, avg_acc = 22.042, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3462% (1812548/33903469 bytes)
+now_epoch = 336    Thu Dec  3 01:19:34 2026
+test_acc = 25.000, avg_acc = 21.011, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3611% (1817594/33903469 bytes)
+now_epoch = 337    Thu Dec  3 01:19:39 2026
+test_acc = 27.600, avg_acc = 23.746, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3766% (1822858/33903469 bytes)
+now_epoch = 338    Thu Dec  3 01:19:43 2026
+test_acc = 26.000, avg_acc = 22.059, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3733% (1821734/33903469 bytes)
+now_epoch = 339    Thu Dec  3 01:19:47 2026
+test_acc = 28.000, avg_acc = 24.275, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3733% (1821736/33903469 bytes)
+now_epoch = 340    Thu Dec  3 01:19:51 2026
+test_acc = 26.000, avg_acc = 22.026, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3636% (1818436/33903469 bytes)
+now_epoch = 341    Thu Dec  3 01:19:55 2026
+test_acc = 26.400, avg_acc = 22.581, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3703% (1820708/33903469 bytes)
+now_epoch = 342    Thu Dec  3 01:20:00 2026
+test_acc = 28.200, avg_acc = 24.571, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3762% (1822728/33903469 bytes)
+now_epoch = 343    Thu Dec  3 01:20:04 2026
+test_acc = 26.400, avg_acc = 22.498, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4162% (1836278/33903469 bytes)
+now_epoch = 344    Thu Dec  3 01:20:08 2026
+test_acc = 25.800, avg_acc = 21.840, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3615% (1817736/33903469 bytes)
+now_epoch = 345    Thu Dec  3 01:20:13 2026
+test_acc = 25.800, avg_acc = 21.803, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4102% (1834234/33903469 bytes)
+now_epoch = 346    Thu Dec  3 01:20:17 2026
+test_acc = 26.800, avg_acc = 22.962, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4301% (1841008/33903469 bytes)
+now_epoch = 347    Thu Dec  3 01:20:21 2026
+test_acc = 25.800, avg_acc = 22.128, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3934% (1828538/33903469 bytes)
+now_epoch = 348    Thu Dec  3 01:20:25 2026
+test_acc = 25.200, avg_acc = 21.418, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4098% (1834110/33903469 bytes)
+now_epoch = 349    Thu Dec  3 01:20:29 2026
+test_acc = 26.800, avg_acc = 22.941, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4355% (1842808/33903469 bytes)
+now_epoch = 350    Thu Dec  3 01:20:34 2026
+test_acc = 25.200, avg_acc = 20.985, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4369% (1843284/33903469 bytes)
+now_epoch = 351    Thu Dec  3 01:20:38 2026
+test_acc = 26.400, avg_acc = 22.884, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4423% (1845128/33903469 bytes)
+now_epoch = 352    Thu Dec  3 01:20:42 2026
+test_acc = 27.200, avg_acc = 23.411, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4168% (1836478/33903469 bytes)
+now_epoch = 353    Thu Dec  3 01:20:46 2026
+test_acc = 27.000, avg_acc = 23.549, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4001% (1830816/33903469 bytes)
+now_epoch = 354    Thu Dec  3 01:20:50 2026
+test_acc = 28.400, avg_acc = 24.306, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.4041% (1832194/33903469 bytes)
+now_epoch = 355    Thu Dec  3 01:20:55 2026
+test_acc = 27.800, avg_acc = 23.554, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3946% (1828950/33903469 bytes)
+now_epoch = 356    Thu Dec  3 01:20:59 2026
+test_acc = 27.200, avg_acc = 22.699, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3812% (1824414/33903469 bytes)
+now_epoch = 357    Thu Dec  3 01:21:03 2026
+test_acc = 27.400, avg_acc = 23.198, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3801% (1824026/33903469 bytes)
+now_epoch = 358    Thu Dec  3 01:21:07 2026
+test_acc = 26.600, avg_acc = 22.134, test_best_acc = 24.800, avg_best_acc = 21.325
+estimated overhead = 5.3632% (1818318/33903469 bytes)
+now_epoch = 359    Thu Dec  3 01:21:12 2026
+test_acc = 24.200, avg_acc = 20.328, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4356% (1842842/33903469 bytes)
+now_epoch = 360    Thu Dec  3 01:21:16 2026
+test_acc = 25.800, avg_acc = 21.538, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4228% (1838508/33903469 bytes)
+now_epoch = 361    Thu Dec  3 01:21:20 2026
+test_acc = 27.200, avg_acc = 23.760, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4336% (1842194/33903469 bytes)
+now_epoch = 362    Thu Dec  3 01:21:24 2026
+test_acc = 25.400, avg_acc = 21.579, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4139% (1835486/33903469 bytes)
+now_epoch = 363    Thu Dec  3 01:21:29 2026
+test_acc = 26.800, avg_acc = 22.682, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4169% (1836510/33903469 bytes)
+now_epoch = 364    Thu Dec  3 01:21:33 2026
+test_acc = 29.000, avg_acc = 24.655, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4339% (1842296/33903469 bytes)
+now_epoch = 365    Thu Dec  3 01:21:37 2026
+test_acc = 27.000, avg_acc = 23.309, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4347% (1842548/33903469 bytes)
+now_epoch = 366    Thu Dec  3 01:21:41 2026
+test_acc = 26.400, avg_acc = 22.817, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4886% (1860832/33903469 bytes)
+now_epoch = 367    Thu Dec  3 01:21:45 2026
+test_acc = 27.400, avg_acc = 23.719, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.5017% (1865256/33903469 bytes)
+now_epoch = 368    Thu Dec  3 01:21:50 2026
+test_acc = 27.000, avg_acc = 23.491, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4577% (1850336/33903469 bytes)
+now_epoch = 369    Thu Dec  3 01:21:54 2026
+test_acc = 26.400, avg_acc = 22.188, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4921% (1862002/33903469 bytes)
+now_epoch = 370    Thu Dec  3 01:21:58 2026
+test_acc = 27.000, avg_acc = 23.021, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4622% (1851870/33903469 bytes)
+now_epoch = 371    Thu Dec  3 01:22:02 2026
+test_acc = 26.200, avg_acc = 22.494, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4566% (1849978/33903469 bytes)
+now_epoch = 372    Thu Dec  3 01:22:07 2026
+test_acc = 25.400, avg_acc = 21.848, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4589% (1850764/33903469 bytes)
+now_epoch = 373    Thu Dec  3 01:22:11 2026
+test_acc = 26.200, avg_acc = 22.296, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4710% (1854850/33903469 bytes)
+now_epoch = 374    Thu Dec  3 01:22:15 2026
+test_acc = 27.000, avg_acc = 23.133, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4513% (1848172/33903469 bytes)
+now_epoch = 375    Thu Dec  3 01:22:19 2026
+test_acc = 27.600, avg_acc = 24.087, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4591% (1850812/33903469 bytes)
+now_epoch = 376    Thu Dec  3 01:22:23 2026
+test_acc = 26.400, avg_acc = 22.113, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4510% (1848070/33903469 bytes)
+now_epoch = 377    Thu Dec  3 01:22:28 2026
+test_acc = 26.600, avg_acc = 23.328, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4653% (1852932/33903469 bytes)
+now_epoch = 378    Thu Dec  3 01:22:32 2026
+test_acc = 26.400, avg_acc = 22.439, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4676% (1853702/33903469 bytes)
+now_epoch = 379    Thu Dec  3 01:22:37 2026
+test_acc = 27.000, avg_acc = 22.461, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4608% (1851386/33903469 bytes)
+now_epoch = 380    Thu Dec  3 01:22:41 2026
+test_acc = 27.200, avg_acc = 22.950, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4673% (1853610/33903469 bytes)
+now_epoch = 381    Thu Dec  3 01:22:45 2026
+test_acc = 25.800, avg_acc = 21.519, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4698% (1854436/33903469 bytes)
+now_epoch = 382    Thu Dec  3 01:22:49 2026
+test_acc = 26.200, avg_acc = 22.850, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4919% (1861950/33903469 bytes)
+now_epoch = 383    Thu Dec  3 01:22:53 2026
+test_acc = 24.600, avg_acc = 20.563, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4554% (1849586/33903469 bytes)
+now_epoch = 384    Thu Dec  3 01:22:58 2026
+test_acc = 26.000, avg_acc = 21.619, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4555% (1849610/33903469 bytes)
+now_epoch = 385    Thu Dec  3 01:23:02 2026
+test_acc = 27.000, avg_acc = 23.157, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4439% (1845666/33903469 bytes)
+now_epoch = 386    Thu Dec  3 01:23:06 2026
+test_acc = 26.800, avg_acc = 23.668, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4895% (1861136/33903469 bytes)
+now_epoch = 387    Thu Dec  3 01:23:10 2026
+test_acc = 25.800, avg_acc = 22.250, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4552% (1849496/33903469 bytes)
+now_epoch = 388    Thu Dec  3 01:23:15 2026
+test_acc = 26.200, avg_acc = 21.971, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.5073% (1867154/33903469 bytes)
+now_epoch = 389    Thu Dec  3 01:23:19 2026
+test_acc = 26.200, avg_acc = 22.554, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.5042% (1866108/33903469 bytes)
+now_epoch = 390    Thu Dec  3 01:23:23 2026
+test_acc = 26.400, avg_acc = 22.589, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4939% (1862620/33903469 bytes)
+now_epoch = 391    Thu Dec  3 01:23:27 2026
+test_acc = 27.200, avg_acc = 23.299, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.5066% (1866938/33903469 bytes)
+now_epoch = 392    Thu Dec  3 01:23:31 2026
+test_acc = 24.600, avg_acc = 21.532, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.5025% (1865534/33903469 bytes)
+now_epoch = 393    Thu Dec  3 01:23:36 2026
+test_acc = 27.400, avg_acc = 23.401, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4743% (1855978/33903469 bytes)
+now_epoch = 394    Thu Dec  3 01:23:40 2026
+test_acc = 28.000, avg_acc = 23.726, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4750% (1856212/33903469 bytes)
+now_epoch = 395    Thu Dec  3 01:23:44 2026
+test_acc = 26.600, avg_acc = 23.002, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4761% (1856590/33903469 bytes)
+now_epoch = 396    Thu Dec  3 01:23:48 2026
+test_acc = 25.000, avg_acc = 21.744, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4956% (1863184/33903469 bytes)
+now_epoch = 397    Thu Dec  3 01:23:52 2026
+test_acc = 27.000, avg_acc = 22.316, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4405% (1844528/33903469 bytes)
+now_epoch = 398    Thu Dec  3 01:23:57 2026
+test_acc = 27.000, avg_acc = 23.057, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4702% (1854594/33903469 bytes)
+now_epoch = 399    Thu Dec  3 01:24:01 2026
+test_acc = 25.800, avg_acc = 21.719, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4679% (1853808/33903469 bytes)
+now_epoch = 400    Thu Dec  3 01:24:05 2026
+test_acc = 27.200, avg_acc = 23.354, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4575% (1850274/33903469 bytes)
+now_epoch = 401    Thu Dec  3 01:24:09 2026
+test_acc = 25.400, avg_acc = 21.196, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4749% (1856196/33903469 bytes)
+now_epoch = 402    Thu Dec  3 01:24:13 2026
+test_acc = 27.200, avg_acc = 23.261, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4363% (1843090/33903469 bytes)
+now_epoch = 403    Thu Dec  3 01:24:18 2026
+test_acc = 26.800, avg_acc = 22.840, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4176% (1836744/33903469 bytes)
+now_epoch = 404    Thu Dec  3 01:24:22 2026
+test_acc = 26.800, avg_acc = 23.093, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4288% (1840564/33903469 bytes)
+now_epoch = 405    Thu Dec  3 01:24:26 2026
+test_acc = 27.000, avg_acc = 22.770, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3896% (1827278/33903469 bytes)
+now_epoch = 406    Thu Dec  3 01:24:30 2026
+test_acc = 26.600, avg_acc = 22.634, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3847% (1825606/33903469 bytes)
+now_epoch = 407    Thu Dec  3 01:24:35 2026
+test_acc = 26.600, avg_acc = 22.958, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4186% (1837102/33903469 bytes)
+now_epoch = 408    Thu Dec  3 01:24:39 2026
+test_acc = 27.800, avg_acc = 23.707, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3847% (1825584/33903469 bytes)
+now_epoch = 409    Thu Dec  3 01:24:43 2026
+test_acc = 25.800, avg_acc = 21.985, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4068% (1833108/33903469 bytes)
+now_epoch = 410    Thu Dec  3 01:24:47 2026
+test_acc = 27.000, avg_acc = 23.112, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4147% (1835786/33903469 bytes)
+now_epoch = 411    Thu Dec  3 01:24:51 2026
+test_acc = 27.200, avg_acc = 23.382, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4022% (1831532/33903469 bytes)
+now_epoch = 412    Thu Dec  3 01:24:56 2026
+test_acc = 26.400, avg_acc = 22.869, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4091% (1833876/33903469 bytes)
+now_epoch = 413    Thu Dec  3 01:25:00 2026
+test_acc = 26.400, avg_acc = 22.869, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4388% (1843950/33903469 bytes)
+now_epoch = 414    Thu Dec  3 01:25:04 2026
+test_acc = 27.600, avg_acc = 24.405, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4267% (1839852/33903469 bytes)
+now_epoch = 415    Thu Dec  3 01:25:08 2026
+test_acc = 26.200, avg_acc = 22.093, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3877% (1826624/33903469 bytes)
+now_epoch = 416    Thu Dec  3 01:25:13 2026
+test_acc = 27.800, avg_acc = 23.396, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3967% (1829678/33903469 bytes)
+now_epoch = 417    Thu Dec  3 01:25:17 2026
+test_acc = 27.400, avg_acc = 23.143, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3943% (1828842/33903469 bytes)
+now_epoch = 418    Thu Dec  3 01:25:21 2026
+test_acc = 27.800, avg_acc = 23.852, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4216% (1838108/33903469 bytes)
+now_epoch = 419    Thu Dec  3 01:25:25 2026
+test_acc = 27.000, avg_acc = 22.923, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3464% (1812614/33903469 bytes)
+now_epoch = 420    Thu Dec  3 01:25:30 2026
+test_acc = 27.200, avg_acc = 22.783, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3465% (1812634/33903469 bytes)
+now_epoch = 421    Thu Dec  3 01:25:34 2026
+test_acc = 27.400, avg_acc = 23.171, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3334% (1808220/33903469 bytes)
+now_epoch = 422    Thu Dec  3 01:25:38 2026
+test_acc = 27.600, avg_acc = 23.473, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3536% (1815058/33903469 bytes)
+now_epoch = 423    Thu Dec  3 01:25:43 2026
+test_acc = 27.800, avg_acc = 23.647, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3723% (1821398/33903469 bytes)
+now_epoch = 424    Thu Dec  3 01:25:47 2026
+test_acc = 26.400, avg_acc = 22.945, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3618% (1817838/33903469 bytes)
+now_epoch = 425    Thu Dec  3 01:25:51 2026
+test_acc = 26.600, avg_acc = 22.792, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3600% (1817220/33903469 bytes)
+now_epoch = 426    Thu Dec  3 01:25:55 2026
+test_acc = 28.000, avg_acc = 23.739, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3444% (1811942/33903469 bytes)
+now_epoch = 427    Thu Dec  3 01:25:59 2026
+test_acc = 28.200, avg_acc = 23.906, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3421% (1811170/33903469 bytes)
+now_epoch = 428    Thu Dec  3 01:26:04 2026
+test_acc = 26.400, avg_acc = 22.461, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3435% (1811620/33903469 bytes)
+now_epoch = 429    Thu Dec  3 01:26:08 2026
+test_acc = 27.400, avg_acc = 23.736, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3844% (1825504/33903469 bytes)
+now_epoch = 430    Thu Dec  3 01:26:12 2026
+test_acc = 26.600, avg_acc = 22.721, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3667% (1819500/33903469 bytes)
+now_epoch = 431    Thu Dec  3 01:26:16 2026
+test_acc = 26.000, avg_acc = 21.717, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3647% (1818804/33903469 bytes)
+now_epoch = 432    Thu Dec  3 01:26:20 2026
+test_acc = 27.800, avg_acc = 23.025, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3482% (1813220/33903469 bytes)
+now_epoch = 433    Thu Dec  3 01:26:24 2026
+test_acc = 26.800, avg_acc = 23.009, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3836% (1825242/33903469 bytes)
+now_epoch = 434    Thu Dec  3 01:26:28 2026
+test_acc = 26.400, avg_acc = 22.330, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3820% (1824680/33903469 bytes)
+now_epoch = 435    Thu Dec  3 01:26:32 2026
+test_acc = 26.600, avg_acc = 22.397, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3679% (1819892/33903469 bytes)
+now_epoch = 436    Thu Dec  3 01:26:36 2026
+test_acc = 26.800, avg_acc = 22.729, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3922% (1828130/33903469 bytes)
+now_epoch = 437    Thu Dec  3 01:26:40 2026
+test_acc = 27.800, avg_acc = 23.874, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3506% (1814046/33903469 bytes)
+now_epoch = 438    Thu Dec  3 01:26:44 2026
+test_acc = 27.400, avg_acc = 23.039, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3742% (1822050/33903469 bytes)
+now_epoch = 439    Thu Dec  3 01:26:48 2026
+test_acc = 28.000, avg_acc = 23.445, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3875% (1826546/33903469 bytes)
+now_epoch = 440    Thu Dec  3 01:26:52 2026
+test_acc = 26.200, avg_acc = 22.304, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3722% (1821350/33903469 bytes)
+now_epoch = 441    Thu Dec  3 01:26:56 2026
+test_acc = 26.400, avg_acc = 22.180, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4081% (1833534/33903469 bytes)
+now_epoch = 442    Thu Dec  3 01:27:00 2026
+test_acc = 26.000, avg_acc = 21.877, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3874% (1826522/33903469 bytes)
+now_epoch = 443    Thu Dec  3 01:27:04 2026
+test_acc = 26.000, avg_acc = 21.746, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3957% (1829340/33903469 bytes)
+now_epoch = 444    Thu Dec  3 01:27:08 2026
+test_acc = 29.600, avg_acc = 25.492, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3603% (1817328/33903469 bytes)
+now_epoch = 445    Thu Dec  3 01:27:13 2026
+test_acc = 27.400, avg_acc = 23.770, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3907% (1827622/33903469 bytes)
+now_epoch = 446    Thu Dec  3 01:27:17 2026
+test_acc = 28.000, avg_acc = 24.035, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3938% (1828700/33903469 bytes)
+now_epoch = 447    Thu Dec  3 01:27:21 2026
+test_acc = 26.200, avg_acc = 22.248, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4206% (1837772/33903469 bytes)
+now_epoch = 448    Thu Dec  3 01:27:25 2026
+test_acc = 25.600, avg_acc = 22.252, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3977% (1830010/33903469 bytes)
+now_epoch = 449    Thu Dec  3 01:27:29 2026
+test_acc = 26.200, avg_acc = 21.781, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3839% (1825312/33903469 bytes)
+now_epoch = 450    Thu Dec  3 01:27:34 2026
+test_acc = 28.000, avg_acc = 23.819, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3888% (1826982/33903469 bytes)
+now_epoch = 451    Thu Dec  3 01:27:38 2026
+test_acc = 28.600, avg_acc = 24.634, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3790% (1823674/33903469 bytes)
+now_epoch = 452    Thu Dec  3 01:27:42 2026
+test_acc = 28.000, avg_acc = 23.747, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3697% (1820498/33903469 bytes)
+now_epoch = 453    Thu Dec  3 01:27:46 2026
+test_acc = 27.000, avg_acc = 23.007, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4034% (1831948/33903469 bytes)
+now_epoch = 454    Thu Dec  3 01:27:51 2026
+test_acc = 28.200, avg_acc = 24.002, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3682% (1819992/33903469 bytes)
+now_epoch = 455    Thu Dec  3 01:27:55 2026
+test_acc = 26.800, avg_acc = 22.917, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3768% (1822928/33903469 bytes)
+now_epoch = 456    Thu Dec  3 01:27:59 2026
+test_acc = 25.400, avg_acc = 21.922, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3864% (1826182/33903469 bytes)
+now_epoch = 457    Thu Dec  3 01:28:03 2026
+test_acc = 26.000, avg_acc = 22.230, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3949% (1829060/33903469 bytes)
+now_epoch = 458    Thu Dec  3 01:28:07 2026
+test_acc = 27.400, avg_acc = 23.428, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3873% (1826480/33903469 bytes)
+now_epoch = 459    Thu Dec  3 01:28:12 2026
+test_acc = 27.000, avg_acc = 22.421, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4066% (1833032/33903469 bytes)
+now_epoch = 460    Thu Dec  3 01:28:16 2026
+test_acc = 26.000, avg_acc = 22.148, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3958% (1829362/33903469 bytes)
+now_epoch = 461    Thu Dec  3 01:28:20 2026
+test_acc = 26.600, avg_acc = 22.647, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3766% (1822844/33903469 bytes)
+now_epoch = 462    Thu Dec  3 01:28:24 2026
+test_acc = 28.200, avg_acc = 24.095, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4060% (1832830/33903469 bytes)
+now_epoch = 463    Thu Dec  3 01:28:29 2026
+test_acc = 26.800, avg_acc = 22.562, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3779% (1823304/33903469 bytes)
+now_epoch = 464    Thu Dec  3 01:28:33 2026
+test_acc = 27.000, avg_acc = 22.854, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3855% (1825862/33903469 bytes)
+now_epoch = 465    Thu Dec  3 01:28:37 2026
+test_acc = 26.600, avg_acc = 22.335, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3746% (1822178/33903469 bytes)
+now_epoch = 466    Thu Dec  3 01:28:41 2026
+test_acc = 27.200, avg_acc = 23.790, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3964% (1829576/33903469 bytes)
+now_epoch = 467    Thu Dec  3 01:28:46 2026
+test_acc = 28.200, avg_acc = 24.290, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3683% (1820050/33903469 bytes)
+now_epoch = 468    Thu Dec  3 01:28:50 2026
+test_acc = 27.600, avg_acc = 24.222, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4016% (1831330/33903469 bytes)
+now_epoch = 469    Thu Dec  3 01:28:54 2026
+test_acc = 26.000, avg_acc = 22.026, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4244% (1839076/33903469 bytes)
+now_epoch = 470    Thu Dec  3 01:28:58 2026
+test_acc = 26.000, avg_acc = 22.585, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4293% (1840728/33903469 bytes)
+now_epoch = 471    Thu Dec  3 01:29:03 2026
+test_acc = 26.800, avg_acc = 22.667, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3841% (1825412/33903469 bytes)
+now_epoch = 472    Thu Dec  3 01:29:07 2026
+test_acc = 27.400, avg_acc = 23.452, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4124% (1834992/33903469 bytes)
+now_epoch = 473    Thu Dec  3 01:29:11 2026
+test_acc = 28.000, avg_acc = 24.057, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4160% (1836222/33903469 bytes)
+now_epoch = 474    Thu Dec  3 01:29:16 2026
+test_acc = 28.000, avg_acc = 24.565, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3956% (1829284/33903469 bytes)
+now_epoch = 475    Thu Dec  3 01:29:20 2026
+test_acc = 26.400, avg_acc = 22.778, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4075% (1833332/33903469 bytes)
+now_epoch = 476    Thu Dec  3 01:29:24 2026
+test_acc = 27.600, avg_acc = 23.897, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3767% (1822896/33903469 bytes)
+now_epoch = 477    Thu Dec  3 01:29:28 2026
+test_acc = 26.000, avg_acc = 21.899, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3741% (1821996/33903469 bytes)
+now_epoch = 478    Thu Dec  3 01:29:33 2026
+test_acc = 25.000, avg_acc = 21.024, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4013% (1831224/33903469 bytes)
+now_epoch = 479    Thu Dec  3 01:29:37 2026
+test_acc = 25.800, avg_acc = 21.915, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4017% (1831380/33903469 bytes)
+now_epoch = 480    Thu Dec  3 01:29:41 2026
+test_acc = 26.800, avg_acc = 23.311, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.3996% (1830668/33903469 bytes)
+now_epoch = 481    Thu Dec  3 01:29:45 2026
+test_acc = 26.200, avg_acc = 21.940, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4058% (1832760/33903469 bytes)
+now_epoch = 482    Thu Dec  3 01:29:50 2026
+test_acc = 24.200, avg_acc = 20.507, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4156% (1836074/33903469 bytes)
+now_epoch = 483    Thu Dec  3 01:29:54 2026
+test_acc = 27.000, avg_acc = 23.174, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4509% (1848032/33903469 bytes)
+now_epoch = 484    Thu Dec  3 01:29:58 2026
+test_acc = 26.000, avg_acc = 21.870, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4141% (1835568/33903469 bytes)
+now_epoch = 485    Thu Dec  3 01:30:02 2026
+test_acc = 26.600, avg_acc = 22.895, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4406% (1844552/33903469 bytes)
+now_epoch = 486    Thu Dec  3 01:30:06 2026
+test_acc = 27.200, avg_acc = 23.209, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4034% (1831932/33903469 bytes)
+now_epoch = 487    Thu Dec  3 01:30:11 2026
+test_acc = 26.400, avg_acc = 22.370, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4001% (1830814/33903469 bytes)
+now_epoch = 488    Thu Dec  3 01:30:15 2026
+test_acc = 27.400, avg_acc = 24.151, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4287% (1840534/33903469 bytes)
+now_epoch = 489    Thu Dec  3 01:30:19 2026
+test_acc = 27.200, avg_acc = 23.084, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4321% (1841654/33903469 bytes)
+now_epoch = 490    Thu Dec  3 01:30:23 2026
+test_acc = 26.800, avg_acc = 22.813, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4340% (1842298/33903469 bytes)
+now_epoch = 491    Thu Dec  3 01:30:27 2026
+test_acc = 26.800, avg_acc = 22.212, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4271% (1839986/33903469 bytes)
+now_epoch = 492    Thu Dec  3 01:30:32 2026
+test_acc = 27.600, avg_acc = 23.011, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4168% (1836470/33903469 bytes)
+now_epoch = 493    Thu Dec  3 01:30:36 2026
+test_acc = 28.000, avg_acc = 23.983, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4302% (1841030/33903469 bytes)
+now_epoch = 494    Thu Dec  3 01:30:40 2026
+test_acc = 26.800, avg_acc = 22.812, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4558% (1849702/33903469 bytes)
+now_epoch = 495    Thu Dec  3 01:30:44 2026
+test_acc = 26.800, avg_acc = 22.787, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4185% (1837044/33903469 bytes)
+now_epoch = 496    Thu Dec  3 01:30:48 2026
+test_acc = 27.600, avg_acc = 23.620, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4643% (1852604/33903469 bytes)
+now_epoch = 497    Thu Dec  3 01:30:52 2026
+test_acc = 26.000, avg_acc = 21.913, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4117% (1834766/33903469 bytes)
+now_epoch = 498    Thu Dec  3 01:30:56 2026
+test_acc = 27.000, avg_acc = 22.384, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4385% (1843846/33903469 bytes)
+now_epoch = 499    Thu Dec  3 01:31:00 2026
+test_acc = 26.600, avg_acc = 22.700, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4423% (1845114/33903469 bytes)
+now_epoch = 500    Thu Dec  3 01:31:04 2026
+test_acc = 26.200, avg_acc = 22.325, test_best_acc = 24.200, avg_best_acc = 20.328
+estimated overhead = 5.4577% (1850360/33903469 bytes)

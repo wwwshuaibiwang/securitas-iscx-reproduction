@@ -1,0 +1,77 @@
+{
+  "epochs": 500,
+  "batch_size": 256,
+  "training_seed": 19,
+  "learning_rate": 0.001,
+  "action_length": 204,
+  "steps": 1,
+  "split_ratio": 0.7,
+  "loss_weights": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "credit_assignment": "released",
+  "source_commit": "8abb07184976e2c923d5e44c3001880300d8aa29",
+  "source_sha256": {
+    "train_securitas.py": "0f795fdf459db17e84636f93019d521d05628bff19431c24324ecb4a18b5c149",
+    "BSCAttack_agents.py": "702ab65093d1ddf06034b9e14d0be98a5e29a2267668305bd2bdd1490b026f4d",
+    "iscx_data.py": "81b20949f7edb358ed969ae1f05d4342d9444872357effa8aa9b17ada7fcac89",
+    "model.py": "9dad082ac59eea33b4783982373035232d0bb68f9c16ddeb02ad68888fa096ae",
+    "utils.py": "62191440cd2f96afe86d609e4b4b9fee99acefc35f89dbbfdab320944521f707",
+    "data/iscx_session.pkl": "a7c8d26914b8dbcb0c25fc4c05d63262c37e5b6794d4627a9b3749e4c4283533",
+    "models/APP_net.pth": "f41f5b20fa37542ce0f144e006dba17f4b0870289dfd8cbca9c712275cbe0b99"
+  },
+  "public_split_counts": {
+    "train": {
+      "email": 199,
+      "chat": 209,
+      "streaming_multimedia": 776,
+      "file_transfer": 526,
+      "voip": 367,
+      "p2p": 123
+    },
+    "test": {
+      "email": 53,
+      "chat": 60,
+      "streaming_multimedia": 174,
+      "file_transfer": 93,
+      "voip": 86,
+      "p2p": 34
+    }
+  },
+  "paper_targets": {
+    "appnet_accuracy": 0.312,
+    "extra_bandwidth": 0.0621
+  },
+  "paper_split_description": {
+    "classes": 7,
+    "train": 0.7,
+    "validation": 0.1,
+    "test": 0.2
+  },
+  "fixed_evaluation_seeds": [
+    19,
+    47,
+    83
+  ],
+  "environment": {
+    "platform": "Linux-5.15.0-78-generic-x86_64-with-glibc2.39",
+    "python": "3.12.13",
+    "torch": "2.10.0+cu128",
+    "numpy": "1.26.4",
+    "cuda": "12.8",
+    "cudnn": 91002,
+    "visible_gpus": [
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800",
+      "NVIDIA H800"
+    ]
+  },
+  "runner_sha256": "27d3fc841bbe9ff558dbfc5a10b18048fbca927030f77699dc7696670e6fbd72"
+}

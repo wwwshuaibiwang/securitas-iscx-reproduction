@@ -1,0 +1,5 @@
+batch_size,credit_assignment,split,epoch,sessions,mean_accuracy,mean_overhead
+256,released,public_test,500,500,0.46,0.055621328897051805
+256,released,exact_dedup_test,500,406,0.4482758620689655,0.05743127299344216
+256,position-per-trace,public_test,500,500,0.2786666666666667,0.05461327079342038
+256,position-per-trace,exact_dedup_test,500,406,0.2545155993431856,0.05625061338204593
