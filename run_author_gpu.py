@@ -1,6 +1,7 @@
 """Run the released ISCX policy on CUDA and save fixed-epoch checkpoints."""
 
 import argparse
+import csv
 import json
 import os
 from pathlib import Path
@@ -12,7 +13,48 @@ import sys
 from run_author_iscx import ROOT, replace_once
 
 
-def prepare(source, work, epochs):
+def assign_credit_per_trace(agent):
+    agent = replace_once(agent, 'batch_overhead = 0',
+                         'batch_overhead = np.zeros(clip_batch_np.shape[0], dtype=np.int64)')
+    agent, updates = re.subn(r'batch_overhead \+=', 'batch_overhead[dim_1] +=', agent)
+    if updates != 4:
+        raise ValueError(f'Expected four author overhead updates, found {updates}')
+    agent = replace_once(agent, 'extra_bytes += int(added_bytes)', 'extra_bytes += int(added_bytes.sum())')
+    agent = replace_once(agent, 'loss_accuracy = p_correct.mean()', 'loss_accuracy = p_correct.flatten()')
+    agent = replace_once(agent, 'loss_bandwidth = (flow_size + overhead) / (flow_size + eps)',
+                         'loss_bandwidth = (flow_size + len(clip_batch) * overhead) / (flow_size + eps)')
+    agent = replace_once(agent, 'loss_similarity = (l2_dist / (norm_factor + eps)).mean()',
+                         'loss_similarity = l2_dist / (norm_factor + eps)')
+    return replace_once(agent, 'log_p_combo.sum(dim=1) * total_loss_value.detach()',
+                        'log_p_combo[:len(clip_batch)].sum(dim=1) * total_loss_value.detach()')
+
+
+def log_objective(agent):
+    agent = 'import csv\n' + agent
+    agent = replace_once(agent, '        for tensor in self.training_data:',
+                         '        observed_losses = []\n'
+                         '        sample_count = 0\n'
+                         '        for tensor in self.training_data:')
+    agent = replace_once(agent, '                policy_loss.backward(retain_graph=True)',
+                         '                scalars = (total_loss_value, loss_accuracy, loss_similarity, loss_bandwidth, policy_loss)\n'
+                         '                batch_count = len(clip_batch)\n'
+                         '                observed_losses.append(torch.stack([value.detach().mean() for value in scalars]) * batch_count)\n'
+                         '                sample_count += batch_count\n'
+                         '                policy_loss.backward(retain_graph=True)')
+    reset = '                self.mind.reset()'
+    agent = replace_once(agent, reset, reset + '\n        return (torch.stack(observed_losses).sum(dim=0) / sample_count).tolist(), sample_count')
+    agent = replace_once(agent, '            actor.reinforcement_learn(steps=steps, f=f)',
+                         '            training_metrics, samples = actor.reinforcement_learn(steps=steps, f=f)')
+    return replace_once(agent, '            f.flush()\n',
+                        '            with open(model_save_dir + "training_metrics.csv", "a", newline="") as training_log:\n'
+                        '                writer = csv.writer(training_log)\n'
+                        '                if now_epoch == 0:\n'
+                        '                    writer.writerow(("epoch", "objective", "correct_confidence", "normalized_l2", "byte_ratio", "policy_surrogate", "samples", "original_test_accuracy", "original_test_overhead"))\n'
+                        '                writer.writerow((now_epoch + 1, *training_metrics, samples, acc, overhead))\n'
+                        '            f.flush()\n')
+
+
+def prepare(source, work, epochs, record_objective=False, credit_assignment='released'):
     work.mkdir()
     for name in ('iscx_data.py', 'model.py', 'utils.py'):
         shutil.copy2(source / name, work / name)
@@ -49,6 +91,10 @@ def prepare(source, work, epochs):
                          "                torch.save(weights, model_save_dir + f'epoch-{now_epoch + 1:04d}.pth')\n"
                          "                print(f'Epoch {now_epoch + 1}: App-Net accuracy = {acc:.2%}, "
                          "estimated overhead = {overhead:.4%}', flush=True)")
+    if credit_assignment == 'per-trace':
+        agent = assign_credit_per_trace(agent)
+    if record_objective:
+        agent = log_objective(agent)
     for name, code in (('train_securitas.py', entry), ('BSCAttack_agents.py', agent)):
         compile(code, name, 'exec')
         (work / name).write_text(code, encoding='utf-8')
@@ -59,11 +105,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--name', required=True)
     parser.add_argument('--epochs', type=int, default=500)
+    parser.add_argument('--batch-size', type=int, default=256)
+    parser.add_argument('--log-objective', action='store_true')
+    parser.add_argument('--credit-assignment', choices=('released', 'per-trace'), default='released')
     parser.add_argument('--seed', type=int, default=2023)
     parser.add_argument('--prepare-only', action='store_true')
     args = parser.parse_args()
-    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.name) or args.epochs < 1:
-        parser.error('Use a positive epoch count and a directory name made of letters, digits, underscores or hyphens')
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.name) or min(args.epochs, args.batch_size) < 1:
+        parser.error('Use positive epoch and batch counts and a name containing letters, digits, underscores or hyphens')
     source = ROOT / 'upstream' / 'Securitas-main' / 'web_securitas_training'
     data = source / 'data' / 'iscx_session.pkl'
     proxy = source / 'models' / 'APP_net.pth'
@@ -73,13 +122,15 @@ def main():
     output = ROOT / 'results' / args.name
     output.mkdir(parents=True, exist_ok=False)
     code = output / 'cuda-source'
-    milestones = prepare(source, code, args.epochs)
+    milestones = prepare(source, code, args.epochs, args.log_objective, args.credit_assignment)
     command = [sys.executable, '-u', str(code / 'train_securitas.py'), '--gpu', '0',
                '--data', str(data), '--checkpoint', str(proxy), '--epochs', str(args.epochs),
-               '--batch-size', '256', '--lr', '0.001', '--seed', str(args.seed),
+               '--batch-size', str(args.batch_size), '--lr', '0.001', '--seed', str(args.seed),
+               '--patch-length', '204', '--steps', '1', '--split-ratio', '0.7', '--loss-weights', '0.6,0.2,0.2',
                '--output-root', str(output), '--output-dir', 'training']
     (output / 'run.json').write_text(json.dumps({'command': command, 'checkpoints': milestones,
         'cuda_visible_devices': os.environ.get('CUDA_VISIBLE_DEVICES'),
+        'credit_assignment': args.credit_assignment, 'training_objective_recorded': args.log_objective,
         'evaluation_split': 'author test split, kept for baseline comparison'}, indent=2), encoding='utf-8')
     print(f'Results directory: {output}', flush=True)
     if args.prepare_only:
@@ -99,6 +150,11 @@ def main():
         checkpoint = output / 'training' / f'epoch-{epoch:04d}.pth'
         if not checkpoint.is_file() or checkpoint.stat().st_size == 0:
             sys.exit(f'Training finished without the expected checkpoint: {checkpoint}')
+    if args.log_objective:
+        with (output / 'training' / 'training_metrics.csv').open(newline='') as handle:
+            completed_epochs = [int(row['epoch']) for row in csv.DictReader(handle)]
+        if completed_epochs != list(range(1, args.epochs + 1)):
+            sys.exit('Training objective history is incomplete')
 
 
 if __name__ == '__main__':

@@ -16,6 +16,14 @@ git -C upstream/Securitas-main checkout --detach 8abb07184976e2c923d5e44c3001880
 
 ## 运行
 
+### 对照论文图 25 和改进策略
+
+```bash
+python -u run_iscx_paper_study.py all --tag iscx-paper-01
+```
+
+公开版分别用批大小 128、256 和 512 各跑 500 轮，再以批大小 256 运行逐流损失版本。脚本保存逐轮训练损失和固定种子评估结果。运行参数、论文表 2 的数据差异和结果解释见 [复现条件](docs/PAPER_REPRODUCTION.md)。
+
 ### GitHub 下载后运行完整对照
 
 ```bash
