@@ -57,22 +57,29 @@ def load_experiment(output, anchor=None):
     net.eval()
     actor = entry.agent(net, None, None, 204, [0.6, 0.2, 0.2], 0.7)
     actor.build_robot(8, 0.001)
-    if anchor is not None:
+    if anchor is not None and anchor.suffix != '.json':
         actor.mind.load_state_dict(torch.load(anchor, map_location='cpu', weights_only=True))
     actor.mind.eval()
     return entry, flows, net, actor
 
 
 @torch.inference_mode()
-def make_templates(actor):
-    state = torch.arange(8).reshape(-1, 1)
-    actions = []
-    for _ in range(actor.combo_size):
-        state, _ = actor.select_action(state, mode='test')
-        actions.append(state)
-        actor.mind.increment_stage()
-    actor.mind.reset()
-    original = torch.cat(actions, dim=1).numpy()
+def make_templates(actor, anchor=None):
+    if anchor is not None and anchor.suffix == '.json':
+        original = np.asarray(json.loads(anchor.read_text(encoding='utf-8'))['actions'])
+        if original.shape != (8, actor.combo_size) or original.dtype.kind not in 'iu':
+            raise ValueError(f'Invalid action matrix in {anchor}')
+        if np.any(original < 0) or np.any(original >= np.asarray(actor.space)):
+            raise ValueError(f'Action indices out of range in {anchor}')
+    else:
+        state = torch.arange(8).reshape(-1, 1)
+        actions = []
+        for _ in range(actor.combo_size):
+            state, _ = actor.select_action(state, mode='test')
+            actions.append(state)
+            actor.mind.increment_stage()
+        actor.mind.reset()
+        original = torch.cat(actions, dim=1).numpy()
     anchor = original[0]
     templates = {'anchor_fixed': anchor}
     for index, action in enumerate(original[1:], start=1):
@@ -217,7 +224,7 @@ def test_selection(entry, flows, net, actor, selection, seeds, output):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--name', required=True)
-    parser.add_argument('--anchor', type=Path, default=ANCHOR, help='Securitas policy checkpoint used to build the template bank')
+    parser.add_argument('--anchor', type=Path, default=ANCHOR, help='Policy checkpoint (.pth) or exported actions (.json)')
     parser.add_argument('--verify-selection', type=Path, help='Reuse a frozen selection with additional simulation seeds')
     parser.add_argument('--selection-only', action='store_true', help='Save the candidate selection without testing it')
     parser.add_argument('--constrained', action='store_true', help='Shortlist more adaptive candidates under fit-only byte caps')
@@ -238,7 +245,7 @@ def main():
         (output / 'selection.json').write_text(json.dumps(selection, indent=2), encoding='utf-8')
         test_selection(entry, flows, net, actor, selection, [19, 47, 83, 2023, 2024], output)
         return
-    original, templates = make_templates(actor)
+    original, templates = make_templates(actor, args.anchor)
     names = list(templates)
     bank = np.stack(list(templates.values()))
     train_x, train_y, train_dir = entry.clean_data(*entry.load_epoch_data(flows, 'train'))

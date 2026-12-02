@@ -16,6 +16,14 @@ git -C upstream/Securitas-main checkout --detach 8abb07184976e2c923d5e44c3001880
 
 ## 运行
 
+### GitHub 下载后运行完整对照
+
+```bash
+python -u run_h800_from_github.py
+```
+
+入口要求已安装 PyTorch 和 curl。它安装其余 Python 依赖，从作者仓库按固定提交下载所需的七个文件并校验 SHA-256，再执行两组完整的 CPU 方法对照。两组分别使用种子 2023 和 19 的第 500 轮策略导出的动作。每份 JSON 保存八种起始状态各自的动作序列，并记录原检查点的 SHA-256。输出位于 `results/v100-*-s2023-suite/summary.csv` 和 `results/v100-*-s19-suite/summary.csv`。
+
 ### CPU 基线试跑
 
 ```bash

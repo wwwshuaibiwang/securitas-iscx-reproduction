@@ -175,7 +175,7 @@ def main():
     parser.add_argument('--tag', default='h800')
     parser.add_argument('--jobs', choices=('auto', '1', '2'), default='auto')
     parser.add_argument('--seeds', type=int, nargs='+', default=[47, 83])
-    parser.add_argument('--anchor', type=Path, help='Use an existing 500-epoch checkpoint for the comparisons')
+    parser.add_argument('--anchor', type=Path, help='Use an existing checkpoint or exported actions for the comparisons')
     args = parser.parse_args()
     if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9_-]*', args.tag):
         parser.error('--tag must use letters, numbers, underscores or hyphens')
